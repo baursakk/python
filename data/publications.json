@@ -1,0 +1,1456 @@
+[
+  {
+    "bibcode": "2016cosp...41E1409N",
+    "citation_count": 0,
+    "abstract": "Gravity affects all living organisms on Earth, and plays a role in multiple processes in them. In microgravity conditions (e.g., on board of a spacecraft) many of these processes are disturbed, e.g., spatial orientation is lost, mass and heat exchange is distorted, many adaptive mechanisms no longer function, etc. Negation of these adverse effects by creation of pseudo-gravity to by centrifugation is complicated, expensive and unpractical. We propose to use naturally occurring magnetic heterogeneity of all living cells and high gradient magnetic fields as an alternative approach to negating the adverse effects of microgravity on living systems. In non-uniform magnetic field, magnetically heterogeneous objects experience a system of ponderomotive forces. For a weak magnetic particle, the net ponderomotive magnetic force: Fm = Δχ•V•grad(H2/2), where Δχ is the difference of susceptibilities of the particle and the surrounding media, V is the volume of the particle, grad(H2/2) is the dynamic factor of the magnetic field. We studied magnetic heterogeneity of plant gravity receptor cells, prepared and conducted experiments on board of the space station \"Mir\" on providing a gravity-like stimulus for flax seedlings using high gradient magnetic field (\"Magnetogravistat\" experiment). Later, a more sophisticated version of this experiment was flown on STS-107. These experiments provided new data on the mechanisms of plant gravity reception and created a method for substituting gravity for a living organism by a force of a different physical nature, to negate the adverse effects of microgravity. Since the ponderomotive force is proportional to the dynamic factor of the field grad(H2/2), the stronger the field, and the faster it changes over distance, the higher is the dynamic factor and the stronger the ponderomotive force. Therefore, in the small vicinity of a small ferromagnetic particle (preferably metallic micro or nano-particles), the forces are very significant even for weak magnetic objects, and can have significant effects on multiple processes in living cells/organisms. It was reported, that such high gradient magnetic fields can affect cell differentiation and cell proliferation processes in ground-based experiments. To prevent oxidation of ultradisperse ferromagnetic particles in aqueous media, it is beneficial to coat their surface with carbon. Suitable protected metallic micro- and nano-particles can be produced by a variety of techniques (CVD, plasmachemistry, joint grinding, etc.). Ferro-carbon particles produced by plasmachemical technique have high sorption capacities for various organic and inorganic compounds (as well as for various cell metabolites), can be formed in rather stable aqueous suspensions, and be controlled (e.g., sedimented) by a magnetic field. This makes these particles a very interesting research tool. In our opinion, biological experiments with ferro-carbon nano-structured particles in microgravity will generate important scientific data and will allow creating new methods of negating the adverse effects of microgravity on living systems.",
+    "author": [
+      "Nechitailo, Galina S.",
+      "Kuznetsov, Anatoli",
+      "Kuznetsov, Oleg"
+    ],
+    "pub": "41st COSPAR Scientific Assembly",
+    "title": [
+      "Biological Experiments in Microgravity Conditions Using Magnetic Micro- and Nano-Particles"
+    ],
+    "year": "2016",
+    "summary": "Gravity affects all living organisms on Earth, and plays a role in multiple processes in them. In microgravity conditions (e.g., on board of a spacecraft) many of these processes are disturbed. Negation of these adverse effects by creation of pseudo-gravity to by centrifugation is complicated, expensive and unpractical. We propose to use naturally occurring magnetic heterogeneity of all living cells and high gradient magnetic fields as an alternative approach."
+  },
+  {
+    "bibcode": "1994ESASP.366..461W",
+    "citation_count": 1,
+    "author": [
+      "Willemsen, H."
+    ],
+    "pub": "Life Sciences Research in Space",
+    "title": [
+      "Automatic hardware for biological experiments in microgravity"
+    ],
+    "year": "1994",
+    "summary": "Резюме недоступно"
+  },
+  {
+    "bibcode": "2014cosp...40E2245N",
+    "citation_count": 0,
+    "abstract": "All organisms on Earth use gravity for their lifecycles. Microgravity disturbs the lifecycles significantly: orientation ability is damaged, thermo and mass exchange processes are changed, adaptation mechanisms are destroyed. A recovering the normal life cycle of organism in future long-term mission requires an artificial gravity which is complicate and not realistic with present technologies. We propose to use a magnetic properties of the biological objects for recovering of the gravity-dependent biological processes in organism during space flight. Based on result of magnetic properties investigation in gravity-sensitive plant cells, we have prepared and carried out the experiments on space station MIR. For the experiments, Magnitogravistat device was designed and installed on the station. The aim of the experiment was to replace a gravity factor of plant with a magnetic factor. The magnetic effect is based on the fact, that a magnetic particle of V volume is under the force F=ΔæVHgradH in the magnetic gradient gradH, where Δæ is the difference between the magnetic susceptibility of particle and media. When the particles are placed into the cell, the cell can be managed by the magnetic field. In laboratory experiment the iron-carbon particles of 1-2 um with nanostructurised surface and high adsorption properties have been used. The particles can be suspended in water and adsorbed chemicals including cell metabolites. In strong magnetic field, the particles can be agglomerated and the liquid substrate can be replaced. The local magnetic field near the particles can influence on cell processes. The magnetic field causes a cell differentiation and can influence on cell proliferation. A new space experiment with magnetic particles is planned to get a knowledge on cell influence and to improve a cell metabolism.",
+    "author": [
+      "Nechitailo, Galina S.",
+      "Kuznetsov, Anatoli",
+      "Malashin, S."
+    ],
+    "pub": "40th COSPAR Scientific Assembly",
+    "title": [
+      "Prospective of ultradispersic magnetic particles in biological experiments in microgravity"
+    ],
+    "year": "2014",
+    "summary": "Magnitogravistat device was designed and installed on the station. The aim of the experiment was to replace a gravity factor of plant with a magnetic factor. The magnetic effect is based on the fact, that a magnetic particle of V volume is under the force F=ΔæVHgradH."
+  },
+  {
+    "bibcode": "2016PlnSc.243..115V",
+    "abstract": "We take a critical view of recent spaceflight experiments in plant biology. Including in-flight 1-g controls identifies true microgravity effects versus other effects of spaceflight. Increasing genetic diversity of plants studied in space prevents genotype-specific results. Utilization of next-generation technologies for gene expression profiling increases scientific return of space experiments via increased sensitivity.",
+    "author": [
+      "Vandenbrink, Joshua P.",
+      "Kiss, John Z."
+    ],
+    "doi": [
+      "10.1016/j.plantsci.2015.11.004"
+    ],
+    "keyword": [
+      "Experimental controls",
+      "International Space Station",
+      "Microgravity",
+      "Space biology",
+      "Next-generation sequencing"
+    ],
+    "pub": "Plant Science",
+    "title": [
+      "Space, the final frontier: A critical review of recent experiments performed in microgravity"
+    ],
+    "year": "2016",
+    "citation_count": 44,
+    "summary": "We take a critical view of recent spaceflight experiments in plant biology. Including in-flight 1-g controls identifies true microgravity effects. Increasing genetic diversity of plants studied in space prevents genotype-specific results. Utilization of next-generation technologies for gene expression profiling increases scientific return of space experiments."
+  },
+  {
+    "bibcode": "2014MicST..26..159H",
+    "abstract": "SJ-10 program provides a mission of space microgravity experiments including both fields of microgravity science and space life science aboard the 24th recoverable satellite of China. Scientific purpose of the program is to promote the scientific research in the space microgravity environment by operating the satellite at lower earth orbit for 2 weeks. There are totally 27 experiments, including 17 ones in the field of microgravity science (microgravity fluid physics 6, microgravity combustion 3, and space materials science 8) and 10 in the field of space life science (radiation biology 3, gravitational biology 3, and space biotechnology 4). These experiments were selected from more than 200 applications. The satellite will be launched in the end of 2015 or a bit later. It is expected that many fruitful scientific results on microgravity science and space life science will be contributed by this program.",
+    "author": [
+      "Hu, W. R.",
+      "Zhao, J. F.",
+      "Long, M.",
+      "Zhang, X. W.",
+      "Liu, Q. S.",
+      "Hou, M. Y.",
+      "Kang, Q.",
+      "Wang, Y. R.",
+      "Xu, S. H.",
+      "Kong, W. J.",
+      "Zhang, H.",
+      "Wang, S. F.",
+      "Sun, Y. Q.",
+      "Hang, H. Y.",
+      "Huang, Y. P.",
+      "Cai, W. M.",
+      "Zhao, Y.",
+      "Dai, J. W.",
+      "Zheng, H. Q.",
+      "Duan, E. K.",
+      "Wang, J. F."
+    ],
+    "doi": [
+      "10.1007/s12217-014-9390-0"
+    ],
+    "keyword": [
+      "Microgravity science",
+      "Microgravity fluid physics",
+      "Microgravity combustion",
+      "Space materials science",
+      "Space life science",
+      "Radiation biology",
+      "Gravitational biology",
+      "Space biotechnology",
+      "SJ-10"
+    ],
+    "pub": "Microgravity Science and Technology",
+    "title": [
+      "Space Program SJ-10 of Microgravity Research"
+    ],
+    "year": "2014",
+    "citation_count": 64,
+    "summary": "SJ-10 program provides a mission of space microgravity experiments including both fields of microgravity science and space life science aboard the 24th recoverable satellite of China. The satellite will be launched in the end of 2015 or a bit later. It is expected that many fruitful scientific results will be contributed by this program."
+  },
+  {
+    "bibcode": "2017MicST..29...97K",
+    "citation_count": 9,
+    "abstract": "Gravity affects all biological systems, and various types of platforms have been developed to mimic microgravity on the Earth';s surface. A three-dimensional clinostat (3D clinostat) has been constructed to reduce the directionality of gravitation. In this report, we attempted to optimize a 3D clinostat for a life science experiment. Since a 3D clinostat is equipped with two motors, we fixed the angular velocity of one (primary) motor and varied it for the other (secondary) motor. In this condition, each motor ran constantly and continuously in one direction during the experiment. We monitored the direction of the normal vector using a 3D acceleration sensor, and also performed a computer simulation for comparison with the experimental data. To determine the optimal revolution for our life science experiment (i.e., a revolution yielding the strongest effects), we examined the promoter activity of two genes that were reported to be affected by microgravity. We found that the ratio of velocity of 4:1.8 (0.55) was optimal for our biological system. Our results indicate that changes of the revolutions of a 3D clinostat have a direct impact on the result and furthermore that the revolutions of the two motors have to be separately adjusted in order to guarantee an optimal simulation of microgravity.",
+    "author": [
+      "Kim, Sun Myong",
+      "Kim, Hyunju",
+      "Yang, Dongmin",
+      "Park, Jihyung",
+      "Park, Rackhyun",
+      "Namkoong, Sim",
+      "Lee, Jin I.",
+      "Choi, Inho",
+      "Kim, Han-Sung",
+      "Kim, Hyoungsoon",
+      "Park, Junsoo"
+    ],
+    "doi": [
+      "10.1007/s12217-016-9529-2"
+    ],
+    "keyword": [
+      "Microgravity",
+      "Clinostat",
+      "Optimization",
+      "Life science"
+    ],
+    "pub": "Microgravity Science and Technology",
+    "title": [
+      "An Experimental and Theoretical Approach to Optimize a Three-Dimensional Clinostat for Life Science Experiments"
+    ],
+    "year": "2017",
+    "summary": "A three-dimensional clinostat has been constructed to reduce the directionality of gravitation. To determine the optimal revolution for our life science experiment, we examined the promoter activity of two genes that were reported to be affected by microgravity. We found that the ratio of velocity of 4:1.8 (0.55) w was the best."
+  },
+  {
+    "bibcode": "2021LSSR...28...74S",
+    "abstract": "Plant biology experiments in real and simulated microgravity have significantly contributed to our understanding of physiology and behavior of plants. How do plants perceive microgravity? How that perception translates into stimulus? And in turn plant's response and adaptation to microgravity through physiological, cellular, and molecular changes have been reasonably well documented in the literature. Knowledge gained through these plant biology experiments in microgravity helped to successfully cultivate crops in space. For instance, salad crop such as red romaine lettuce grown on the International Space Station (ISS) is allowed to incorporate into the crew's supplementary diet. However, the use of plants as a sustainable bio-regenerative life support system (BLSS) to produce fresh food and O2, reduce CO2 level, recycle metabolic waste, and efficient water management for long-duration space exploration missions requires critical gap filling research. Hence, it is inevitable to reflect and review plant biology microgravity research findings time and again with a new set of data available in the literature. With that in focus, the current article discusses phenotypic, physiological, biochemical, cell cycle, cell wall changes and molecular responses of plants to microgravity both in real and simulated conditions with the latest literature.",
+    "author": [
+      "Sathasivam, Malarvizhi",
+      "Hosamani, Ravikumar",
+      "K Swamy, Basavalingayya",
+      "Kumaran G, Sreejalekshmi"
+    ],
+    "doi": [
+      "10.1016/j.lssr.2020.10.001"
+    ],
+    "keyword": [
+      "Plants",
+      "Microgravity",
+      "Spaceflight",
+      "Bioregenerative Life Support System"
+    ],
+    "pub": "Life Sciences in Space Research",
+    "title": [
+      "Plant responses to real and simulated microgravity"
+    ],
+    "year": "2021",
+    "citation_count": 24,
+    "summary": "Plants' response and adaptation to microgravity through physiological, cellular, and molecular changes have been reasonably well documented in the literature. Knowledge gained through these plant biology experiments in microgravity helped to successfully cultivate crops in space."
+  },
+  {
+    "bibcode": "2020LSSR...25...53P",
+    "abstract": "The Arthrospira-B experiment is the first experiment in space ever allowing the online measurements of both oxygen production rate and growth rate of Limnospira indica PCC8005 in batch photobioreactors running on-board ISS. Four bioreactors were integrated in the ISS Biolab facility. Each reactor was composed of two chambers (gas and liquid) separated by a PTFE membrane and was run in batch conditions. Oxygen production was monitored by online measurement of the total pressure increase in the gas chamber. The experiments are composed of several successive batch cultures for each reactor, performed in parallel on ISS and on ground. In this work, a model for the growth of the cyanobacterium Limnospira indica PCC8005 (also known as Arthrospira or spirulina) in these space membrane photobioreactors was proposed and the simulation results obtained are compared to the experimental results gathered in space and on ground. <P />The photobioreactor model was based on a light transfer limitation model, already used to describe and predict the growth and oxygen production in small to large scale ground photobioreactors. It was completed by a model for pH prediction in the liquid phase allowing assessment of the pH increase associated to the bicarbonate consumption for the biomass growth. A membrane gas-liquid transfer model is used to predict the gas pressure increase in the gas chamber. Substrate limitation is considered in the biological model. <P />A quite satisfactory fit was achieved between experimental and simulation results when a suitable mixing of the liquid phase was maintained. The data showed that microgravity has no first order effect on the oxygen production rate of Limnospira indica PCC8005 in a photobioreactor operating in space in zero gravity conditions.",
+    "author": [
+      "Poughon, Laurent",
+      "Laroche, Céline",
+      "Creuly, Catherine",
+      "Dussap, Claude-Gilles",
+      "Paille, Christel",
+      "Lasseur, Christophe",
+      "Monsieurs, Pieter",
+      "Heylen, Wietse",
+      "Coninx, Ilse",
+      "Mastroleo, Felice",
+      "Leys, Natalie"
+    ],
+    "doi": [
+      "10.1016/j.lssr.2020.03.002"
+    ],
+    "keyword": [
+      "MELiSSA",
+      "Limnospira indica PCC 8005",
+      "Photobioreactors",
+      "Model",
+      "ISS Flight experiment",
+      "Microgravity"
+    ],
+    "pub": "Life Sciences in Space Research",
+    "title": [
+      "Limnospira indica PCC8005 growth in photobioreactor: model and simulation of the ISS and ground experiments"
+    ],
+    "year": "2020",
+    "citation_count": 32,
+    "summary": "The Arthrospira-B experiment is the first experiment in space ever allowing the online measurements of both oxygen production rate and growth rate of Limnospira indica PCC8005."
+  },
+  {
+    "bibcode": "2000JAP....87.6194B",
+    "abstract": "We discuss new opportunities that present themselves with the advent of very high magnetic field resistive magnets with appreciable central bore access. A detailed description of the parameters of the magnetic force environment for the case of diamagnetic materials in a water-cooled Bitter-type resistive magnet is provided for the reader who may have an interest in low-gravity experiments. We discuss emerging research activities involving novel uses of magnetic forces in high field resistive magnets at the National High Magnetic Field Laboratory. Particular attention is given to the area of diamagnetic materials that allow a low or \"zero\" gravity state, i.e., magnetic levitation. These include studies involving plant growth, protein crystallization, and dynamics of single particles and granular materials. In the latter case, unique aspects of the magnetic force environment allow low gravity experiments on particulates that cannot be performed on the Space Shuttle due to the lack of a weak confining potential in space.",
+    "author": [
+      "Brooks, J. S.",
+      "Reavis, J. A.",
+      "Medwood, R. A.",
+      "Stalcup, T. F.",
+      "Meisel, M. W.",
+      "Steinberg, E.",
+      "Arnowitz, L.",
+      "Stover, C. C.",
+      "Perenboom, J. A. A. J."
+    ],
+    "doi": [
+      "10.1063/1.372653"
+    ],
+    "keyword": [
+      "75.50.Ww",
+      "81.10.Mx",
+      "81.70.Ha",
+      "81.90.+c",
+      "85.70.Rp",
+      "Permanent magnets",
+      "Growth in microgravity environments",
+      "Testing in microgravity environments",
+      "Other topics in materials science",
+      "Magnetic levitation propulsion and control devices"
+    ],
+    "pub": "Journal of Applied Physics",
+    "title": [
+      "New opportunities in science, materials, and biological systems in the low-gravity (magnetic levitation) environment (invited)"
+    ],
+    "year": "2000",
+    "citation_count": 41,
+    "summary": "We discuss emerging research activities involving novel uses of magnetic forces in high field resistive magnets. Particular attention is given to the area of diamagnetic materials that allow a low or \"zero\" gravity state. These include studies involving plant growth, protein crystallization, and dynamics of single particles and granular materials."
+  },
+  {
+    "bibcode": "2012MicST..24..365B",
+    "abstract": "The need for an in-orbit 1×g control originated from the fact that Space radiation or other environmental factors of Space flight could not be excluded as cause for the effects on biological systems that were mainly interpreted as effects of the weightlessness environment. Indeed, in many experiments the 1×g reference centrifuge on board revealed the same data as the 1×g controls on ground, proving the lack of gravity was causing the results. In other cases, the reference centrifuge data were intermediate or clearly different to the ground data which was either due to interrupted 1×g conditions on board or to other, sometimes not well understood factors. This triggered also the development of sophisticated hardware allowing the start, i.e. the transition from 1×g to 0×g, or the termination of the experiment without stopping the centrifuge. Recently developed facilities provide also a complete life support system on the centrifuge rotor. Besides the in-flight 1×g control, acceleration experiments required a centrifuge for determination of threshold values in orbit.",
+    "author": [
+      "Brinckmann, Enno"
+    ],
+    "doi": [
+      "10.1007/s12217-012-9300-2"
+    ],
+    "keyword": [
+      "Gravity stimulus",
+      "Microgravity",
+      "Centrifuge",
+      "Threshold",
+      "ISS"
+    ],
+    "pub": "Microgravity Science and Technology",
+    "title": [
+      "Centrifuges and Their Application for Biological Experiments in Space"
+    ],
+    "year": "2012",
+    "citation_count": 7,
+    "summary": "The need for an in-orbit 1×g control originated from the fact that Space radiation or other environmental factors of Space flight could not be excluded as cause for the effects on biological systems. This triggered also the development of sophisticated hardware allowing the start, i.e. the transition to 0×g."
+  },
+  {
+    "bibcode": "2020NatCo..11.5523C",
+    "abstract": "Microorganisms are employed to mine economically important elements from rocks, including the rare earth elements (REEs), used in electronic industries and alloy production. We carried out a mining experiment on the International Space Station to test hypotheses on the bioleaching of REEs from basaltic rock in microgravity and simulated Mars and Earth gravities using three microorganisms and a purposely designed biomining reactor. Sphingomonas desiccabilis enhanced mean leached concentrations of REEs compared to non-biological controls in all gravity conditions. No significant difference in final yields was observed between gravity conditions, showing the efficacy of the process under different gravity regimens. Bacillus subtilis exhibited a reduction in bioleaching efficacy and Cupriavidus metallidurans showed no difference compared to non-biological controls, showing the microbial specificity of the process, as on Earth. These data demonstrate the potential for space biomining and the principles of a reactor to advance human industry and mining beyond Earth.",
+    "author": [
+      "Cockell, Charles S.",
+      "Santomartino, Rosa",
+      "Finster, Kai",
+      "Waajen, Annemiek C.",
+      "Eades, Lorna J.",
+      "Moeller, Ralf",
+      "Rettberg, Petra",
+      "Fuchs, Felix M.",
+      "Van Houdt, Rob",
+      "Leys, Natalie",
+      "Coninx, Ilse",
+      "Hatton, Jason",
+      "Parmitano, Luca",
+      "Krause, Jutta",
+      "Koehler, Andrea",
+      "Caplin, Nicol",
+      "Zuijderduijn, Lobke",
+      "Mariani, Alessandro",
+      "Pellari, Stefano S.",
+      "Carubia, Fabrizio",
+      "Luciani, Giacomo",
+      "Balsamo, Michele",
+      "Zolesi, Valfredo",
+      "Nicholson, Natasha",
+      "Loudon, Claire-Marie",
+      "Doswald-Winkler, Jeannine",
+      "Herová, Magdalena",
+      "Rattenbacher, Bernd",
+      "Wadsworth, Jennifer",
+      "Craig Everroad, R.",
+      "Demets, René"
+    ],
+    "doi": [
+      "10.1038/s41467-020-19276-w"
+    ],
+    "pub": "Nature Communications",
+    "title": [
+      "Space station biomining experiment demonstrates rare earth element extraction in microgravity and Mars gravity"
+    ],
+    "year": "2020",
+    "citation_count": 54,
+    "summary": "Microorganisms are employed to mine economically important elements from rocks. Rare earth elements (REEs) are used in electronic industries and alloy production. We carried out a mining experiment on the International Space Station."
+  },
+  {
+    "bibcode": "2019FrPS...10.1577K",
+    "abstract": "Life on Earth has evolved under the influence of gravity. This force has played an important role in shaping development and morphology from the molecular level to the whole organism. Although aquatic life experiences reduced gravity effects, land plants have evolved under a 1-g environment. Understanding gravitational effects requires changing the magnitude of this force. One method of eliminating gravity''s influence is to enter into a free-fall orbit around the planet, thereby achieving a balance between centripetal force of gravity and the centrifugal force of the moving object. This balance is often mistakenly referred to as microgravity, but is best described as weightlessness. In addition to actually compensating gravity, instruments such as clinostats, random-positioning machines (RPM), and magnetic levitation devices have been used to eliminate effects of constant gravity on plant growth and development. However, these platforms do not reduce gravity but constantly change its direction. Despite these fundamental differences, there are few studies that have investigated the comparability between these platforms and weightlessness. Here, we provide a review of the strengths and weaknesses of these analogs for the study of plant growth and development compared to spaceflight experiments. We also consider reduced or partial gravity effects via spaceflight and analog methods. While these analogs are useful, the fidelity of the results relative to spaceflight depends on biological parameters and environmental conditions that cannot be simulated in ground-based studies.",
+    "author": [
+      "Kiss, John Z.",
+      "Wolverton, Chris",
+      "Wyatt, Sarah E.",
+      "Hasenstein, Karl H.",
+      "van Loon, Jack J. W. A."
+    ],
+    "doi": [
+      "10.3389/fpls.2019.01577"
+    ],
+    "keyword": [
+      "Arabidopsis",
+      "clinostat",
+      "plant growth",
+      "simulated microgravity",
+      "random positioning machine",
+      "reduced gravity",
+      "spaceflight experiments"
+    ],
+    "pub": "Frontiers in Plant Science",
+    "title": [
+      "Comparison of Microgravity Analogs to Spaceflight in Studies of Plant Growth and Development"
+    ],
+    "year": "2019",
+    "citation_count": 27,
+    "summary": "Life on Earth has evolved under the influence of gravity. This force has played an important role in shaping development and morphology from the molecular level to the whole organism. Understanding gravitational effects requires changing the magnitude of this force."
+  },
+  {
+    "bibcode": "2012Plant.236..635K",
+    "citation_count": 34,
+    "abstract": "While there is a great deal of knowledge regarding plant growth and development in microgravity aboard orbiting spacecraft, there is little information available about these parameters in reduced or fractional gravity conditions (less than the nominal 1g on Earth). Thus, in these experiments using the European Modular Cultivation System on the International Space Station, we studied the interaction between phototropism and gravitropism in the WT and mutants of phytochrome A and B of Arabidopis thaliana. Fractional gravity and the 1g control were provided by centrifuges in the spaceflight hardware, and unidirectional red and blue illumination followed a white light growth period in the time line of the space experiments. The existence of red-light-based positive phototropism in hypocotyls of seedlings that is mediated by phytochrome was confirmed in these microgravity experiments. Fractional gravity studies showed an attenuation of red-light-based phototropism in both roots and hypocotyls of seedlings occurring due to gravitational accelerations ranging from 0.l to 0.3g. In contrast, blue-light negative phototropism in roots, which was enhanced in microgravity compared with the 1g control, showed a significant attenuation at 0.3g. In addition, our studies suggest that the well-known red-light enhancement of blue-light-induced phototropism in hypocotyls is likely due to an indirect effect by the attenuation of gravitropism. However, red-light enhancement of root blue-light-based phototropism may occur via a more direct effect on the phototropism system itself, most likely through the phytochrome photoreceptors. To our knowledge, these experiments represent the first to examine the behavior of flowering plants in fractional or reduced gravity conditions.",
+    "author": [
+      "Kiss, John Z.",
+      "Millar, Katherine D. L.",
+      "Edelmann, Richard E."
+    ],
+    "doi": [
+      "10.1007/s00425-012-1633-y"
+    ],
+    "keyword": [
+      "Arabidopsis",
+      "Gravitropism",
+      "Microgravity",
+      "Phototropism",
+      "Phytochrome",
+      "Space biology"
+    ],
+    "pub": "Planta",
+    "title": [
+      "Phototropism of Arabidopsis thaliana in microgravity and fractional gravity on the International Space Station"
+    ],
+    "year": "2012",
+    "summary": "There is little information available about plant growth and development in reduced or fractional gravity conditions (less than the nominal 1g on Earth) We studied the interaction between phototropism and gravitropism in the WT and mutants of phytochrome A and B of Arabidopis thaliana."
+  },
+  {
+    "bibcode": "2009MicST..21..287B",
+    "citation_count": 80,
+    "abstract": "A Random Positioning Machine (RPM) is a laboratory instrument to provide continuous random change in orientation relative to the gravity vector of an accommodated (biological) experiment. The use of the RPM can generate effects comparable to the effects of true microgravity when the changes in direction are faster than the object's response time to gravity. Thus, relatively responsive living objects, like plants but also other systems, are excellent candidates to be studied on RPMs. In this paper the working principle, technology and control modes will be explained and an overview of the previously used and available experiment systems will be presented. Current and future developments like a microscope facility or fluid handling systems on the RPM and the option to provide partial gravity control modes simulating for instance Mars or Moon gravity will be discussed.",
+    "author": [
+      "Borst, A. G.",
+      "van Loon, Jack J. W. A."
+    ],
+    "doi": [
+      "10.1007/s12217-008-9043-2"
+    ],
+    "keyword": [
+      "Random positioning machine",
+      "2D 3D clinostat",
+      "Simulated microgravity",
+      "Microweight",
+      "Hypogravity"
+    ],
+    "pub": "Microgravity Science and Technology",
+    "title": [
+      "Technology and Developments for the Random Positioning Machine, RPM"
+    ],
+    "year": "2009",
+    "summary": "A Random Positioning Machine (RPM) is a laboratory instrument to provide continuous random change in orientation relative to the gravity vector. The use of the RPM can generate effects comparable to the effects of true microgravity when the changes in direction are faster than the object's response time to gravity."
+  },
+  {
+    "bibcode": "2013ESASP.706E..21S",
+    "citation_count": 0,
+    "abstract": "SyNRGE (Symbiotic Nodulation in a Reduced Gravity Environment) was a sortie mission on STS-135 in the Biological Research in Canisters (BRIC) hardware to study the effect of μg on a plant-microbe symbiosis resulting in biological nitrogen fixation. Medicago truncatula, a model species for the legume family, was inoculated with its bacterial symbiont, Sinorhizobium meliloti, to observe early biomolecular events associated with infection and nodulation in Petri Dish Fixation Units (PDFU’s). Two sets of experiments were conducted in orbit and in 24-hour delayed ground controls. Experiments were designed to determine if S. meliloti would infect M. truncatula and initiate biomolecular changes associated with nodule formation and if the μg environment altered the host plant and/or bacteria to induce nodule formation upon return to 1g. Initial analysis results demonstrate that the legumes and bacteria cultivated in μg have potential to develop a symbiotic interaction, but suggest that μg alters their ability to form nodules upon return to 1g. (Research supported by NASA ESMD/ Advance Capabilities Division grant NNX10AR09A)",
+    "author": [
+      "Stutte, Gary W.",
+      "Roberts, Michael S."
+    ],
+    "pub": "Life in Space for Life on Earth",
+    "title": [
+      "Microgravity Effects on the Early Events of Biological Nitrogen Fixation in Medicago Truncatula: Results from the SyNRGE Experiment"
+    ],
+    "year": "2013",
+    "summary": "SyNRGE (Symbiotic Nodulation in a Reduced Gravity Environment) was a sortie mission on STS-135 in the Biological Research in Canisters (BRIC) hardware. Two sets of experiments were conducted in orbit and in 24-hour delayed ground controls."
+  },
+  {
+    "bibcode": "2009RScI...80k5102Z",
+    "citation_count": 6,
+    "abstract": "A crystal growth apparatus was designed and built to study the effect of growth modifiers, antifreeze proteins and antifreeze glycoproteins (AFGPs), on ice crystal growth kinetics and morphology. We used a capillary growth technique to obtain a single ice crystal with well-defined crystallographic orientation grown in AFGP solution. The basal plane was readily observed by rotation of the capillary. The main growth chamber is approximately a 0.8ml cylindrical volume. A triple window arrangement was used to minimize temperature gradients and allow for up to 10mm working distance objective lens. Temperature could be established to within ±10mK in as little as 3.5min and controlled to within ±2mK after 15min for at least 10h. The small volume growth chamber and fast equilibration times were necessary for parabolic flight microgravity experiments. The apparatus was designed for use with inverted and side mount configurations.",
+    "author": [
+      "Zepeda, Salvador",
+      "Nakatsubo, Shunichi",
+      "Furukawa, Yoshinori"
+    ],
+    "doi": [
+      "10.1063/1.3222739"
+    ],
+    "keyword": [
+      "capillarity",
+      "crystal growth from solution",
+      "crystal morphology",
+      "crystal orientation",
+      "freezing",
+      "ice",
+      "lenses",
+      "molecular biophysics",
+      "nucleation",
+      "proteins",
+      "temperature control",
+      "zero gravity experiments",
+      "81.10.Dn",
+      "82.37.Rs",
+      "87.14.E-",
+      "64.60.Q-",
+      "82.39.-k",
+      "81.10.Mx",
+      "Growth from solutions",
+      "Single molecule manipulation of proteins and other biological molecules",
+      "Proteins",
+      "Nucleation",
+      "Chemical kinetics in biological systems",
+      "Growth in microgravity environments"
+    ],
+    "pub": "Review of Scientific Instruments",
+    "title": [
+      "Apparatus for single ice crystal growth from the melt"
+    ],
+    "year": "2009",
+    "summary": "A crystal growth apparatus was designed and built to study the effect of growth modifiers and antifreeze proteins on ice crystal growth kinetics. We used a capillary growth technique to obtain a single ice crystal with well-defined crystallographic orientation grown in AFGP solution. The basal plane was readily observed by rotation of the capillary."
+  },
+  {
+    "bibcode": "2012MicST..24..397V",
+    "citation_count": 8,
+    "abstract": "In this paper we report about the BIOKIS payload: a multidisciplinary set of experiments and measurements in the fields of Biology (4) and Dosimetry (3) performed in microgravity. BIOKIS took advantage of the last STS-134 Endeavour mission and engineering state of the art in Space Life Science. The BIOKIS payload is compact, efficient, and capable to host experiments with different samples and science disciplines. Moreover, the time overlap of biological experiments and dosimetry measurements will produce more insightful information.",
+    "author": [
+      "Vukich, Marco",
+      "Ganga, Pier Luigi",
+      "Cavalieri, Duccio",
+      "Rizzetto, Lisa",
+      "Rivero, Damariz",
+      "Pollastri, Susanna",
+      "Mugnai, Sergio",
+      "Mancuso, Stefano",
+      "Pastorelli, Sandro",
+      "Lambreva, Maya",
+      "Antonacci, Amina",
+      "Margonelli, Andrea",
+      "Bertalan, Ivo",
+      "Johanningmeier, Udo",
+      "Giardi, Maria Teresa",
+      "Rea, Giuseppina",
+      "Pugliese, Mariagabriella",
+      "Quarto, Maria",
+      "Roca, Vincenzo",
+      "Zanini, Alba",
+      "Borla, Oscar",
+      "Rebecchi, Lorena",
+      "Altiero, Tiziana",
+      "Guidetti, Roberto",
+      "Cesari, Michele",
+      "Marchioro, Trevor",
+      "Bertolani, Roberto",
+      "Pace, Emanuele",
+      "De Sio, Antonio",
+      "Casarosa, Massimo",
+      "Tozzetti, Lorenzo",
+      "Branciamore, Sergio",
+      "Gallori, Enzo",
+      "Scarigella, Monica",
+      "Bruzzi, Mara",
+      "Bucciolini, Marta",
+      "Talamonti, Cinzia",
+      "Donati, Alessandro",
+      "Zolesi, Valfredo"
+    ],
+    "doi": [
+      "10.1007/s12217-012-9309-6"
+    ],
+    "keyword": [
+      "DAMA",
+      "BIOKIS",
+      "BIOKON",
+      "Experiment hardware",
+      "Experiment unit",
+      "BioS-SPORE",
+      "Arabidops-ISS",
+      "PHOTOEVOLUTION",
+      "TARDIKISS",
+      "HiDOSE",
+      "3DISS",
+      "nDOSE"
+    ],
+    "pub": "Microgravity Science and Technology",
+    "title": [
+      "BIOKIS: A Model Payload for Multidisciplinary Experiments in Microgravity"
+    ],
+    "year": "2012",
+    "summary": "The BIOKIS payload is compact, efficient, and capable to host experiments with different samples and science disciplines. The time overlap of biological experiments and dosimetry measurements will produce more insightful information."
+  },
+  {
+    "bibcode": "2025AdSpR..75.6786L",
+    "abstract": "The SSPACE Astrobiology Payload (SAP) series, starting with the SAP-1 project is designed to conduct in situ microbiology experiments in low earth orbit. This payload series aims to understand the behaviour of microbial organisms in space, particularly those critical for human health, and the corresponding effects due to microgravity and solar/galactic radiation. SAP-1 focuses on studying Bacillus clausii and Bacillus coagulans, bacteria beneficial to humans. It aims to provide a space laboratory for astrobiology experiments under microgravity conditions. The hardware developed for these experiments is indigenous and tailored to meet the unique requirements of autonomous microbiology experiments by controlling pressure, temperature, and nutrition flow to bacteria. A rotating platform, which forms the core design, is innovatively utilised to regulate the flow and mixing of nutrients with dormant bacteria. The technology demonstration models developed at SSPACE have yielded promising results, with ongoing efforts to refine, adapt for space conditions, and prepare for integration with nanosatellites or space modules. The anticipated payload will be compact, approximately 1U in size (10 cm x 10 cm x 10 cm), consume less than 5 W power, and offer flexibility for various microbiological studies.",
+    "author": [
+      "Lokaveer, A.",
+      "Khaire, Vikram",
+      "Anjana, Thomas",
+      "Yasir, Maliyekkal",
+      "Yogahariharan, S.",
+      "Dewangan, Akash",
+      "Mahajan, Saurabh Kishor",
+      "Tembhurne, Sakshi Aravind",
+      "Gupta, Gunja Subhash",
+      "Bhalla, Devashish",
+      "Dhruva, Anantha Datta",
+      "Kumar, Aloke",
+      "Viswanathan, Koushik",
+      "Narayanan, Anand",
+      "Hari, Priyadarshnam"
+    ],
+    "doi": [
+      "10.1016/j.asr.2025.01.059",
+      "10.48550/arXiv.2407.21183"
+    ],
+    "keyword": [
+      "Astrobiology",
+      "Nanosatellite",
+      "Microbiology",
+      "Probiotics",
+      "Bacillus clausii",
+      "Astrophysics - Instrumentation and Methods for Astrophysics",
+      "Astrophysics - Earth and Planetary Astrophysics",
+      "Physics - Biological Physics"
+    ],
+    "pub": "Advances in Space Research",
+    "title": [
+      "The SAP-1 payload: A technology demonstration for space-based microbiology experiments"
+    ],
+    "year": "2025",
+    "citation_count": 0,
+    "summary": "The SSPACE Astrobiology Payload (SAP) series is designed to conduct in situ microbiology experiments in low earth orbit. SAP-1 focuses on studying Bacillus clausii and Bacillus coagulans, bacteria beneficial to humans."
+  },
+  {
+    "bibcode": "2010NewPh.186..648M",
+    "citation_count": 33,
+    "abstract": "Summary • The aim of this study was to investigate phototropism in plants grown in microgravity conditions without the complications of a 1-g environment. Experiments performed on the International Space Station (ISS) were used to explore the mechanisms of both blue-light- and red-light-induced phototropism in plants. • This project utilized the European Modular Cultivation System (EMCS), which has environmental controls for plant growth as well as centrifuges for gravity treatments used as a 1-g control. Images captured from video tapes were used to analyze the growth, development, and curvature of Arabidopsis thaliana plants that developed from seed in space. • A novel positive phototropic response to red light was observed in hypocotyls of seedlings that developed in microgravity. This response was not apparent in seedlings grown on Earth or in the 1-g control during the space flight. In addition, blue-light-based phototropism had a greater response in microgravity compared with the 1-g control. • Although flowering plants are generally thought to lack red light phototropism, our data suggest that at least some flowering plants may have retained a red light sensory system for phototropism. Thus, this discovery may have important implications for understanding the evolution of light sensory systems in plants.",
+    "author": [
+      "Millar, Katherine D. L.",
+      "Kumar, Prem",
+      "Correll, Melanie J.",
+      "Mullen, Jack L.",
+      "Hangarter, Roger P.",
+      "Edelmann, Richard E.",
+      "Kiss, John Z."
+    ],
+    "doi": [
+      "10.1111/j.1469-8137.2010.03211.x"
+    ],
+    "keyword": [
+      "Arabidopsis thaliana",
+      "European Modular Cultivation System (EMCS)",
+      "International Space Station (ISS)",
+      "microgravity",
+      "phototropism",
+      "phytochrome",
+      "red light",
+      "space biology"
+    ],
+    "pub": "New Phytologist",
+    "title": [
+      "A novel phototropic response to red light is revealed in microgravity"
+    ],
+    "year": "2010",
+    "summary": "The aim of this study was to investigate phototropism in plants grown in microgravity conditions without the complications of a 1-g environment. Experiments performed on the International Space Station (ISS) were used to explore the mechanisms of both blue-light- and red- light-induced phototropicism."
+  },
+  {
+    "bibcode": "2005ESASP.590..487H",
+    "citation_count": 0,
+    "abstract": "The Biology In Microgravity (BIM) experiment module was flown in microgravity during 6 minutes on the sounding rocket MASER 10 on May 2, 2005. Swedish Space Corporation, Dutch Space and CCM developed the BIM module under contract from the European Space Agency (ESA). Two cell biology experiments were flown in the BIM module: ACTIN, Role of microgravity on actin metabolism in mammalian cells. Investigator: Prof. Dr. Johannes Boonstra, University of Utrecht (NL). AMUSE, Influence of micrograviy on activation of NF-κB, a principal regulator of inflammation and immunity. Investigator: Prof. Dr. Maikel Peppelenbosch, University of Groningen (NL). The BIM experiments were performed in 48 experiment units containing culture chambers and liquid storage reservoirs with additives, which were added to the culture chambers during the microgravity period of six minutes. Cultures in microgravity and on a 1xg reference centrifuge on-board the module were activated simultaneously with a reference on-ground. The experiment units were prepared hours before launch and were integrated in late access insert systems. The flight system was installed in the module via a hatch. The ground system, with the reference experiment units, was placed in an incubator. During the flight, when microgravity was achieved, all actions were performed to activate and, just before end of microgravity, fixate the experiment samples. The thermal control and the centrifuge worked properly. Due to a hard landing the module was severely damaged, nevertheless almost all experiments could be saved.",
+    "author": [
+      "Holm, Per",
+      "Löfgren, Oscar",
+      "Huijser, Ron",
+      "Willemsen, Harry"
+    ],
+    "keyword": [
+      "Microgravity",
+      "Biology"
+    ],
+    "pub": "17th ESA Symposium on European Rocket and Balloon Programmes and Related Research",
+    "title": [
+      "BIM experiment module and its flight on MASER 10"
+    ],
+    "year": "2005",
+    "summary": "Two cell biology experiments were flown in the BIM module. Cultures in microgravity and on a 1xg reference centrifuge on-board the module were activated simultaneously with a reference on the ground."
+  },
+  {
+    "bibcode": "1989Sci...246..651D",
+    "citation_count": 112,
+    "abstract": "The crystals of most proteins or other biological macromolecules are poorly ordered and diffract to lower resolutions than those observed for most crystals of simple organic and inorganic compounds. Crystallization in the microgravity environment of space may improve crystal quality by eliminating convection effects near growing crystal surfaces. A series of 11 different protein crystal growth experiments was performed on U.S. space shuttle flight STS-26 in September 1988. The microgravity-grown crystals of γ -interferon D<SUP>1</SUP>, porcine elastase, and isocitrate lyase are larger, display more uniform morphologies, and yield diffraction data to significantly higher resolutions than the best crystals of these proteins grown on Earth.",
+    "author": [
+      "Delucas, Lawrence J.",
+      "Smith, Craig D.",
+      "Smith, H. Wilson",
+      "Vijay-Kumar, Senadhi",
+      "Senadhi, Shobha E.",
+      "Ealick, Steven E.",
+      "Carter, Daniel C.",
+      "Snyder, Robert S.",
+      "Weber, Patricia C.",
+      "Salemme, F. Raymond",
+      "Ohlendorf, D. H.",
+      "Einspahr, H. M.",
+      "Clancy, L. L.",
+      "Navia, Manuel A.",
+      "McKeever, Brian M.",
+      "Nagabhushan, T. L.",
+      "Nelson, George",
+      "McPherson, A.",
+      "Koszelak, S.",
+      "Taylor, G.",
+      "Stammers, D.",
+      "Powell, K.",
+      "Darby, G.",
+      "Bugg, Charles E."
+    ],
+    "doi": [
+      "10.1126/science.2510297"
+    ],
+    "pub": "Science",
+    "title": [
+      "Protein Crystal Growth in Microgravity"
+    ],
+    "year": "1989",
+    "summary": "Crystallization in the microgravity environment of space may improve crystal quality by eliminating convection effects near growing crystal surfaces. A series of 11 different protein crystal growth experiments was performed on U.S. space shuttle flight STS-26 in September 1988."
+  },
+  {
+    "bibcode": "2005RPPh...68..799S",
+    "abstract": "Density difference fluid flows and sedimentation of growing crystals are greatly reduced when crystallization takes place in a reduced gravity environment. In the case of macromolecular crystallography a crystal of a biological macromolecule is used for diffraction experiments (x-ray or neutron) so as to determine the three-dimensional structure of the macromolecule. The better the internal order of the crystal then the greater the molecular structure detail that can be extracted. It is this structural information that enables an understanding of how the molecule functions. This knowledge is changing the biological and chemical sciences, with major potential in understanding disease pathologies. <P />In this review, we examine the use of microgravity as an environment to grow macromolecular crystals. We describe the crystallization procedures used on the ground, how the resulting crystals are studied and the knowledge obtained from those crystals. We address the features desired in an ordered crystal and the techniques used to evaluate those features in detail. We then introduce the microgravity environment, the techniques to access that environment and the theory and evidence behind the use of microgravity for crystallization experiments. We describe how ground-based laboratory techniques have been adapted to microgravity flights and look at some of the methods used to analyse the resulting data. Several case studies illustrate the physical crystal quality improvements and the macromolecular structural advances. Finally, limitations and alternatives to microgravity and future directions for this research are covered. <P />Macromolecular structural crystallography in general is a remarkable field where physics, biology, chemistry and mathematics meet to enable insight to the fundamentals of life. As the reader will see, there is a great deal of physics involved when the microgravity environment is applied to crystallization, some of it known, and undoubtedly much yet to discover.",
+    "author": [
+      "Snell, Edward H.",
+      "Helliwell, John R."
+    ],
+    "doi": [
+      "10.1088/0034-4885/68/4/R02"
+    ],
+    "pub": "Reports on Progress in Physics",
+    "title": [
+      "Macromolecular crystallization in microgravity"
+    ],
+    "year": "2005",
+    "citation_count": 70,
+    "summary": "Density difference fluid flows and sedimentation of growing crystals are greatly reduced when crystallization takes place in a reduced gravity environment. The better the internal order of the crystal then the greater the molecular structure detail that can be extracted. This knowledge is changing the biological and chemical sciences, with major potential in understanding disease pathologies."
+  },
+  {
+    "bibcode": "2019LSSR...20..113Y",
+    "abstract": "In the mid-1980s, space experiments began to examine if microgravity could alter the biological effects of space radiation. In the late 1990s, repair of DNA strand breaks was reported to not be influenced by microgravity using the pre-irradiated cells, because the exposure doses of space radiation were few due to the short spaceflight. There were, however, conflicting reports depending on the biological endpoints used in various systems. While almost no attempts were made to assess the possibility that the microgravity effects could be altered by space radiation. This was probably due to the general understanding that microgravity plays a major role in space and works independently from space radiation. Recent ground-based simulation studies focusing on DNA oxidative damage and signal transduction suggested that combined effects of microgravity and space radiation might exist. These studies also implicated the importance of research focusing not only on chromosomal DNA but also on cytoplasm, especially mitochondria. Therefore, we propose a new model which accounts for the combined-effects through the window of cellular responses. In this model, the interactions between microgravity and space radiation might occur during the following cellular-responses; (A) damaging and signaling by ROS, (B) damage responses on DNA (repair, replication, transcription, etc.), and (C) expression of gene and protein (regulation by chromatin, epigenetic control, etc.).",
+    "author": [
+      "Yatagai, Fumio",
+      "Honma, Masamitsu",
+      "Dohmae, Naoshi",
+      "Ishioka, Noriaki"
+    ],
+    "doi": [
+      "10.1016/j.lssr.2018.10.004"
+    ],
+    "keyword": [
+      "Space radiation",
+      "Microgravity",
+      "Combined effects",
+      "DNA oxidative damage",
+      "Signal transduction"
+    ],
+    "pub": "Life Sciences in Space Research",
+    "title": [
+      "Biological effects of space environmental factors: A possible interaction between space radiation and microgravity"
+    ],
+    "year": "2019",
+    "citation_count": 26,
+    "summary": "In the mid-1980s, space experiments began to examine if microgravity could alter the biological effects of space radiation. In the late 1990s, repair of DNA strand breaks was reported to not be influenced by microgravity using pre-irradiated cells. Recent ground-based simulation studies focusing on DNA oxidative damage and signal transduction suggested that combined effects of microgravity and space radiation might exist."
+  },
+  {
+    "bibcode": "2024Aeros..11..790M",
+    "abstract": "The study of microgravity, a condition in which an object experiences near-zero weight, is a critical area of research with far-reaching implications for various scientific disciplines. Microgravity allows scientists to investigate fundamental physical phenomena influenced by Earth's gravitational forces, opening up new possibilities in fields such as materials science, fluid dynamics, and biology. However, the complexity and cost of developing and conducting microgravity missions have historically limited the field to well-funded space agencies, universities with dedicated government funding, and large research institutions, creating a significant barrier to entry. This paper presents the MicroGravity Explorer Kit's (MGX) design, a multifunctional platform for conducting microgravity experiments aboard suborbital rocket flights. The MGX aims to democratize access to microgravity research, making it accessible to high school students, undergraduates, and researchers. To ensure that the tool is versatile across different scenarios, the authors conducted a comprehensive literature review on microgravity experiments, and specific requirements for the MGX were established. The MGX is designed as an open-source platform that supports various experiments, reducing costs and accelerating development. The multipurpose experiment consists of a Jetson Nano computer with multiple sensors, such as inertial sensors, temperature and pressure, and two cameras with up to 4k resolution. The project also presents examples of codes for data acquisition and compression and the ability to process images and run machine learning algorithms to interpret results. The MGX seeks to promote greater participation and innovation in space sciences by simplifying the process and reducing barriers to entry. The design of a platform that can democratize access to space and research related to space sciences has the potential to lead to groundbreaking discoveries and advancements in materials science, fluid dynamics, and biology, with significant practical applications such as more efficient propulsion systems and novel materials with unique properties.",
+    "author": [
+      "Moura, Waldenê de Melo",
+      "dos Santos, Carlos Renato",
+      "Freitas, Moisés José dos Santos",
+      "Pinto, Adriano Costa",
+      "Simões, Luciana Pereira",
+      "Moraes, Alison"
+    ],
+    "doi": [
+      "10.3390/aerospace11100790"
+    ],
+    "keyword": [
+      "STEM education in space science",
+      "space sciences innovation",
+      "machine learning in space",
+      "microgravity experiments",
+      "suborbital rocket flights",
+      "Jetson Nano",
+      "low-cost instrumentation"
+    ],
+    "pub": "Aerospace",
+    "title": [
+      "MicroGravity Explorer Kit (MGX): An Open-Source Platform for Accessible Space Science Experiments"
+    ],
+    "year": "2024",
+    "citation_count": 1,
+    "summary": "Microgravity allows scientists to investigate fundamental physical phenomena influenced by Earth's gravitational forces. The MGX aims to democratize access to microgravity research, making it accessible to high school students, undergraduates, and researchers."
+  },
+  {
+    "bibcode": "2014LSSR....3...76Y",
+    "abstract": "Two major factors of space environment are space radiation and microgravity. It is generally considered that a high level of ionizing radiation (IR) in space has an influence on living organisms including humans; therefore, the possible alteration of space-radiation influences by the microgravity environment is of great concern. In fact, examination of such a possibility has been extensively conducted since the early days of space experiments, suggesting a possible synergistic effect of radiation and microgravity in some experiments but a negative observation in others. Because these complicated results remain not well understood, we propose a solution to this problem. Gene expression analysis is one of the solutions to the problem. In fact, gene expression may be changed by microgravity, and further modification may be possible through IR. This result could reveal an interactive effect of both factors on the cellular responses, which could in turn reveal whether the human-health abnormalities expected under the microgravity environment can be altered by space radiation. We believe that this is a new aspect in the study of the interactive effect of radiation and microgravity. However, further improvements in space experimental technologies are required for future studies.",
+    "author": [
+      "Yatagai, Fumio",
+      "Ishioka, Noriaki"
+    ],
+    "doi": [
+      "10.1016/j.lssr.2014.09.005"
+    ],
+    "keyword": [
+      "Space radiation",
+      "Microgravity",
+      "Synergistic effect",
+      "Human health"
+    ],
+    "pub": "Life Sciences in Space Research",
+    "title": [
+      "Are biological effects of space radiation really altered under the microgravity environment?"
+    ],
+    "year": "2014",
+    "citation_count": 15,
+    "summary": "Two major factors of space environment are space radiation and microgravity. It is generally considered that a high level of ionizing radiation in space has an influence on living organisms including humans. Gene expression analysis is one of the solutions to the problem."
+  },
+  {
+    "bibcode": "2017LSSR...15...11T",
+    "abstract": "Studies of multigenerational Caenorhabditis elegans exposed to long-term spaceflight have revealed expression changes of genes involved in longevity, DNA repair, and locomotion. However, results from spaceflight experiments are difficult to reproduce as space missions are costly and opportunities are rather limited for researchers. In addition, multigenerational cultures of C. elegans used in previous studies contribute to mixture of gene expression profiles from both larvae and adult worms, which were recently reported to be different. Usage of different culture media during microgravity simulation experiments might also give rise to differences in the gene expression and biological phenotypes of the worms. In this study, we investigated the effects of simulated microgravity on the gene expression and biological phenotype profiles of a single generation of C. elegans worms cultured on 2 different culture media. A desktop Random Positioning Machine (RPM) was used to simulate microgravity on the worms for approximately 52 to 54 h. Gene expression profile was analysed using the Affymetrix GeneChip® C. elegans 1.0 ST Array. Only one gene (R01H2.2) was found to be downregulated in nematode growth medium (NGM)-cultured worms exposed to simulated microgravity. On the other hand, eight genes were differentially expressed for C. elegans Maintenance Medium (CeMM)-cultured worms in microgravity; six were upregulated, while two were downregulated. Five of the upregulated genes (C07E3.15, C34H3.21, C32D5.16, F35H8.9 and C34F11.17) encode non-coding RNAs. In terms of biological phenotype, we observed that microgravity-simulated worms experienced minimal changes in terms of lifespan, locomotion and reproductive capabilities in comparison with the ground controls. Taking it all together, simulated microgravity on a single generation of C. elegans did not confer major changes to their gene expression and biological phenotype. Nevertheless, exposure of the worms to microgravity lead to higher expression of non-coding RNA genes, which may play an epigenetic role in the worms during longer terms of microgravity exposure.",
+    "author": [
+      "Tee, Ling Fei",
+      "Neoh, Hui-min",
+      "Then, Sue Mian",
+      "Murad, Nor Azian",
+      "Asillam, Mohd Fairos",
+      "Hashim, Mohd Helmy",
+      "Nathan, Sheila",
+      "Jamal, Rahman"
+    ],
+    "doi": [
+      "10.1016/j.lssr.2017.06.002"
+    ],
+    "keyword": [
+      "Caenorhabditis elegans",
+      "Microgravity simulation",
+      "Random Positioning Machine (RPM)",
+      "C. elegans Maintenance Medium (CeMM)",
+      "Gene expression",
+      "Biological phenotype"
+    ],
+    "pub": "Life Sciences in Space Research",
+    "title": [
+      "Effects of simulated microgravity on gene expression and biological phenotypes of a single generation Caenorhabditis elegans cultured on 2 different media"
+    ],
+    "year": "2017",
+    "citation_count": 12,
+    "summary": "Studies of Caenorhabditis elegans exposed to long-term spaceflight have revealed expression changes of genes involved in longevity, DNA repair, and locomotion. Results from spaceflight experiments are difficult to reproduce as space missions are costly and opportunities are rather limited for researchers."
+  },
+  {
+    "bibcode": "2016MicST..28..191B",
+    "abstract": "Knowledge of the role of gravity in fundamental biological processes and, consequently, the impact of exposure to microgravity conditions provide insight into the basics of the development of life as well as enabling long-term space exploration missions. However, experimentation in real microgravity is expensive and scarcely available; thus, a variety of platforms have been developed to provide, on Earth, an experimental condition comparable to real microgravity. With the aim of simulating microgravity conditions, different ground-based facilities (GBF) have been constructed such as clinostats and random positioning machines as well as magnets for magnetic levitation. Here, we give an overview of ground-based facilities for the simulation of microgravity which were used in the frame of an ESA ground-based research programme dedicated to providing scientists access to these experimental capabilities in order to prepare their space experiments.",
+    "author": [
+      "Brungs, Sonja",
+      "Egli, Marcel",
+      "Wuest, Simon L.",
+      "M. Christianen, Peter C.",
+      "W. A. van Loon, Jack J.",
+      "Ngo Anh, Thu Jennifer",
+      "Hemmersbach, Ruth"
+    ],
+    "doi": [
+      "10.1007/s12217-015-9471-8"
+    ],
+    "keyword": [
+      "Levitation",
+      "Clinostat",
+      "Random Positioning Machine",
+      "Simulated microgravity"
+    ],
+    "pub": "Microgravity Science and Technology",
+    "title": [
+      "Facilities for Simulation of Microgravity in the ESA Ground-Based Facility Programme"
+    ],
+    "year": "2016",
+    "citation_count": 35,
+    "summary": "Experimentation in real microgravity is expensive and scarcely available. Ground-based platforms have been developed to provide an experimental condition comparable to real micro gravity. Different ground-based facilities (GBF) have been constructed."
+  },
+  {
+    "bibcode": "2010MMBR...74..121H",
+    "abstract": "The responses of microorganisms (viruses, bacterial cells, bacterial and fungal spores, and lichens) to selected factors of space (microgravity, galactic cosmic radiation, solar UV radiation, and space vacuum) were determined in space and laboratory simulation experiments. In general, microorganisms tend to thrive in the space flight environment in terms of enhanced growth parameters and a demonstrated ability to proliferate in the presence of normally inhibitory levels of antibiotics. The mechanisms responsible for the observed biological responses, however, are not yet fully understood. A hypothesized interaction of microgravity with radiation-induced DNA repair processes was experimentally refuted. The survival of microorganisms in outer space was investigated to tackle questions on the upper boundary of the biosphere and on the likelihood of interplanetary transport of microorganisms. It was found that extraterrestrial solar UV radiation was the most deleterious factor of space. Among all organisms tested, only lichens (Rhizocarpon geographicum and Xanthoria elegans) maintained full viability after 2 weeks in outer space, whereas all other test systems were inactivated by orders of magnitude. Using optical filters and spores of Bacillus subtilis as a biological UV dosimeter, it was found that the current ozone layer reduces the biological effectiveness of solar UV by 3 orders of magnitude. If shielded against solar UV, spores of B. subtilis were capable of surviving in space for up to 6 years, especially if embedded in clay or meteorite powder (artificial meteorites). The data support the likelihood of interplanetary transfer of microorganisms within meteorites, the so-called lithopanspermia hypothesis. `",
+    "author": [
+      "Horneck, Gerda",
+      "Klaus, David M.",
+      "Mancinelli, Rocco L."
+    ],
+    "doi": [
+      "10.1128/MMBR.00016-09"
+    ],
+    "pub": "Microbiology and Molecular Biology Reviews",
+    "title": [
+      "Space Microbiology"
+    ],
+    "year": "2010",
+    "citation_count": 298,
+    "summary": "Microorganisms tend to thrive in the space flight environment. It was found that extraterrestrial solar UV radiation was the most deleterious factor of space. A hypothesized interaction of microgravity with radiation-induced DNA repair processes was experimentally refuted."
+  },
+  {
+    "bibcode": "1991JCrGr.110..333S",
+    "abstract": "The first experiments demonstrating the enhancement of protein crystallization in microgravity were performed on the European Space Agency's first Spacelab mission in 1983 using the liquid/liquid interface diffusion technique and this experiment method will be continued on the European Retrievable Carrier. The current facility fromthe National Aeronautics and Space Administration employs a modified version of the \"hanging drop\" or the vapor diffusion technique. Protein crystal growth programs of NASA, ESA. and other national space programs now utilize a variety of instrumentation, and new methods are being developed to grow and study crystals of biological macromolecules in microgravity. This paper summarizes the present status of the NASA Vapor Diffusion Apparatus and ESA Protein Crystallization Facility.",
+    "author": [
+      "Snyder, Robert S.",
+      "Fuhrmann, Klaus",
+      "Walter, Hannes U."
+    ],
+    "doi": [
+      "10.1016/0022-0248(91)90903-I"
+    ],
+    "pub": "Journal of Crystal Growth",
+    "title": [
+      "Protein crystallization facilities for microgravity experiments"
+    ],
+    "year": "1991",
+    "citation_count": 20,
+    "summary": "The first experiments demonstrating the enhancement of protein crystallization in microgravity were performed on the European Space Agency's first Spacelab mission in 1983. The current facility fromthe National Aeronautics and Space Administration employs a modified version of the \"hanging drop\" or the vapor diffusion technique."
+  },
+  {
+    "bibcode": "2015JPlR..128.1007J",
+    "abstract": "Gravity is a constant unidirectional stimulus on Earth, and gravitropism in plants involves three phases: perception, transduction, and response. In shoots, perception takes place within the endodermis. To investigate the cellular machinery of perception in microgravity, we conducted a spaceflight study with Arabidopsis thaliana seedlings, which were grown in microgravity in darkness using the Biological Research in Canisters (BRIC) hardware during space shuttle mission STS-131. In the 14-day-old etiolated plants, we studied seedling development and the morphological parameters of the endodermal cells in the petiole. Seedlings from the spaceflight experiment (FL) were compared to a ground control (GC), which both were in the BRIC flight hardware. In addition, to assay any potential effects from growth in spaceflight hardware, we performed another control by growing seedlings in Petri dishes in standard laboratory conditions (termed the hardware control, HC). Seed germination was significantly lower in samples grown in flight hardware (FL, GC) compared to the HC. In terms of cellular parameters of endodermal cells, the greatest differences also were between seedlings grown in spaceflight hardware (FL, GC) compared to those grown outside of this hardware (HC). Specifically, the endodermal cells were significantly smaller in seedlings grown in the BRIC system compared to those in the HC. However, a change in the shape of the cell, suggesting alterations in the cell wall, was one parameter that appears to be a true microgravity effect. Taken together, our results suggest that caution must be taken when interpreting results from the increasingly utilized BRIC spaceflight hardware system and that it is important to perform additional ground controls to aid in the analysis of spaceflight experiments.",
+    "author": [
+      "Johnson, Christina M.",
+      "Subramanian, Aswati",
+      "Edelmann, Richard E.",
+      "Kiss, John Z."
+    ],
+    "doi": [
+      "10.1007/s10265-015-0749-0"
+    ],
+    "keyword": [
+      "Gravitropism",
+      "Phototropism",
+      "Space biology",
+      "Spaceflight hardware",
+      "BRIC (Biological Research in Canisters)"
+    ],
+    "pub": "Journal of Plant Research",
+    "title": [
+      "Morphometric analyses of petioles of seedlings grown in a spaceflight experiment"
+    ],
+    "year": "2015",
+    "citation_count": 8,
+    "summary": "Gravitropism in plants involves three phases: perception, transduction, and response. In shoots, perception takes place within the endodermis. We conducted a spaceflight study with Arabidopsis thaliana seedlings."
+  },
+  {
+    "bibcode": "2017AdSpR..59.3045L",
+    "abstract": "A Random Positioning Machine (RPM) is a device used to study the role of gravity on biological systems. This is accomplished through continuous reorientation of the sample such that the net influence of gravity is randomized over time. The aim of this study is to predict fluid flow behavior during such RPM simulated microgravity studies, which may explain differences found between RPM and space flight experiments. An analytical solution is given for a cylinder as a model for an experimental container. Then, a dual-axis rotating frame is used to mimic the motion characteristics of an RPM with sinusoidal rotation frequencies of 0.2 Hz and 0.1 Hz while Particle Image Velocimetry is used to measure the velocity field inside a flask. To reproduce the same experiment numerically, a Direct Numerical Simulation model is used. The analytical model predicts that an increase in the Womersley number leads to higher shear stresses at the cylinder wall and decrease in fluid angular velocity inside the cylinder. The experimental results show that periodic single-axis rotation induces a fluid motion parallel to the wall and that a complex flow is observed for two-axis rotation with a maximum wall shear stress of 8.0 mPa (80 mdyne /cm<SUP>2</SUP>). The experimental and numerical results show that oscillatory motion inside an RPM induces flow motion that can, depending on the experimental samples, reduce the quality of the simulated microgravity. Thus, it is crucial to determine the appropriate oscillatory frequency of the axes to design biological experiments.",
+    "author": [
+      "Leguy, Carole A. D.",
+      "Delfos, René",
+      "Pourquie, Mathieu J. B. M.",
+      "Poelma, Christian",
+      "Westerweel, Jerry",
+      "van Loon, Jack J. W. A."
+    ],
+    "doi": [
+      "10.1016/j.asr.2017.03.009"
+    ],
+    "keyword": [
+      "Random Positioning Machine (RPM)",
+      "Clinostat",
+      "Space biology",
+      "Particle Image Velocimetry (PIV)",
+      "Oscillating flow",
+      "Womersley"
+    ],
+    "pub": "Advances in Space Research",
+    "title": [
+      "Fluid dynamics during Random Positioning Machine micro-gravity experiments"
+    ],
+    "year": "2017",
+    "citation_count": 4,
+    "summary": "A Random Positioning Machine (RPM) is a device used to study the role of gravity on biological systems. The aim of this study is to predict fluid flow behavior during such RPM simulated microgravity studies. This may explain differences found between RPM and space flight experiments."
+  },
+  {
+    "bibcode": "2024gncc.confE...9F",
+    "citation_count": 0,
+    "abstract": "Space offers to humanity many opportunities and at the same time poses several threats, not only physical, like ionizing radiation and microgravity, but also societal and psychological. It may also be argued that the constant background of ionizing radiation from cosmic origin actively influences the evolution of life on a planet. After a brief introduction on these topics, an experiment examining the possibility of enhancing the adaptability of budding yeast (Saccharomyces cerevisiae) to microgravity conditions using genome editing techniques will be presented. S. cerevisiae is a well-known model organism. Its genome can be easily manipulated in the laboratory and it shares common cell properties with plants, animals, and human beings. Therefore, the research outcome is not limited to yeast, but is of a fundamental nature. The implications of the experiment on space exploration will be discussed.",
+    "author": [
+      "Ferrari, Franco"
+    ],
+    "keyword": [
+      "space travel",
+      "ionizing radiation",
+      "microgravity",
+      "Saccharomyces cerevisiae",
+      "astrobiology"
+    ],
+    "pub": "Galactic Nuclei in the Cosmological Context",
+    "title": [
+      "Human space travel: an astrobiologist's point of view"
+    ],
+    "year": "2024",
+    "summary": "An experiment examining the possibility of enhancing the adaptability of budding yeast (Saccharomyces cerevisiae) to microgravity conditions will be presented. The implications of the experiment on space exploration will be discussed."
+  },
+  {
+    "bibcode": "2014PlBio..16S..12K",
+    "citation_count": 34,
+    "abstract": "While there have been numerous studies on the effects of microgravity on plant biology since the beginning of the Space Age, our knowledge of the effects of reduced gravity (less than the Earth nominal 1 g) on plant physiology and development is very limited. Since international space agencies have cited manned exploration of Moon/Mars as long-term goals, it is important to understand plant biology at the lunar (0.17 g) and Martian levels of gravity (0.38 g), as plants are likely to be part of bioregenerative life-support systems on these missions. First, the methods to obtain microgravity and reduced gravity such as drop towers, parabolic flights, sounding rockets and orbiting spacecraft are reviewed. Studies on gravitaxis and gravitropism in algae have suggested that the threshold level of gravity sensing is around 0.3 g or less. Recent experiments on the International Space Station (ISS) showed attenuation of phototropism in higher plants occurs at levels ranging from 0.l g to 0.3 g. Taken together, these studies suggest that the reduced gravity level on Mars of 0.38 g may be enough so that the gravity level per se would not be a major problem for plant development. Studies that have directly considered the impact of reduced gravity and microgravity on bioregenerative life-support systems have identified important biophysical changes in the reduced gravity environments that impact the design of these systems. The author suggests that the current ISS laboratory facilities with on-board centrifuges should be used as a test bed in which to explore the effects of reduced gravity on plant biology, including those factors that are directly related to developing life-support systems necessary for Moon and Mars exploration.",
+    "author": [
+      "Kiss, J. Z.",
+      "Legué, V."
+    ],
+    "doi": [
+      "10.1111/plb.12031"
+    ],
+    "keyword": [
+      "Fractional gravity",
+      "gravitropism",
+      "International Space Station",
+      "microgravity",
+      "phototropism",
+      "reduced gravity",
+      "spaceflight"
+    ],
+    "pub": "Plant Biology",
+    "title": [
+      "Plant biology in reduced gravity on the Moon and Mars"
+    ],
+    "year": "2014",
+    "summary": "Plants are likely to be part of bioregenerative life-support systems on these missions. The methods to obtain microgravity and reduced gravity such as drop towers, parabolic flights and orbiting spacecraft are reviewed."
+  },
+  {
+    "bibcode": "2024asi..confP..13S",
+    "citation_count": 0,
+    "abstract": "The modular Lab-on-Chip (LoC) paradigm has gained significant importance in small satellite development, facilitating the advancement of science in space. Such systems provide an opportunity to perform meaningful research using human-relevant model organisms. MANAS (Microbial Analysis in Space) is India's first miniaturized and autonomous payload setup developed to perform microgravity experiments on bacterial cultures to study changes in biological activity. The MANAS prototype employs a modular design that can be easily adapted for a range of biological organisms. The present realization is designed to incubate milli-fluidic wells for conducting microbiological growth experiments. Independent on-board wells help establish statistical significance as well as incorporate redundancy in case of failure. The milli-fluidic wells are individually regulated and controlled by an automated delivery system comprised of a network of valves, pumps, and reservoirs, for carrying out the experiment via remote telemetry. The system continuously monitors the state of the biological species, using LED-photodiode pairs within the wells, to quantify effects of microgravity on their growth dynamics. We use this prototype system to study the growth pattern of Sporosarcina pasteurii, a spore-forming bacterium widely explored for its capability to induce calcite precipitation. In this work, we will discuss ground test results as well as the overall design architecture of MANAS. We also demonstrate flight and launch compatibilities of the payload with ISRO's Satellite Launch Vehicles, by subjecting it to random vibration and harmonic analyses. With a low power footprint and compact modular design, MANAS also acts as a complete paradigm and a technology demonstrator that could be easily adapted for future biological experiments in outer space environments.",
+    "author": [
+      "Sivan, G. Sai Santhosh",
+      "Kumar, Aloke",
+      "Viswanathan, Koushik"
+    ],
+    "pub": "42nd meeting of the Astronomical Society of India (ASI)",
+    "title": [
+      "Microbial Analysis in Space (MANAS) - A modular payload to understand the growth dynamics in microgravity environment"
+    ],
+    "year": "2024",
+    "summary": "Manas (Microbial Analysis in Space) is India's first miniaturized and autonomous payload setup developed to perform microgravity experiments. The modular Lab-on-Chip (LoC) paradigm has gained significant importance in small satellite development."
+  },
+  {
+    "bibcode": "2020LSSR...27...19A",
+    "abstract": "The interest in re-using flown hardware for new and different space biology experiments is increasing. To match the constraints of the flown hardware with the requirements of the new biological system, innovative methodological approaches are necessary. MULTITROP was a successful plant biology experiment that was performed on the ISS to investigate multiple-tropism interactions during the early stage of seedling growth. We used the hardware designed and flown for the IFOAM experiment in 2009. The main challenge was to implement seeds of a crop species in a growth chamber conceived for yeast culture and to grow the seedlings in microgravity condition but activating seed germination on ground before the launch. Our approach was to adapt the biological system to the hardware constraints and also to the experiment timing and the environmental factors expected during the prelaunch, launch and flight operations. We looked for an objective and repeatable method to effectively select the best suited species. Innovatively, we applied the method of inclusion/exclusion criteria to adapt a new biological system to a reused hardware. The list and the consecutive order of the specific inclusive/exclusive criteria turned out to be a valid support to guide the science team in objectively choosing the most suitable species for the experiment. Among the 50 initial food species, the carrot seeds resulted as the best in satisfying all technical requirements and post-flight data confirmed the expectations.",
+    "author": [
+      "Aronne, Giovanna",
+      "Romano, Leone Ermes",
+      "Izzo, Luigi Gennaro"
+    ],
+    "doi": [
+      "10.1016/j.lssr.2020.07.002"
+    ],
+    "keyword": [
+      "International space station",
+      "Microgravity",
+      "Seed selection",
+      "Seed germination",
+      "Space biology"
+    ],
+    "pub": "Life Sciences in Space Research",
+    "title": [
+      "Subsequent inclusion/exclusion criteria to select the best species for an experiment performed on the ISS in a refurbished hardware"
+    ],
+    "year": "2020",
+    "citation_count": 3,
+    "summary": "MULTITROP was a successful plant biology experiment that was performed on the ISS to investigate multiple-tropism interactions during the early stage of seedling growth. We used the hardware designed and flown for the IFOAM experiment in 2009."
+  },
+  {
+    "bibcode": "2017AdSpR..60..737C",
+    "abstract": "Freely suspended films of smectic liquid crystals are unique examples of quasi two-dimensional fluids. Mechanically stable and with quantized thickness of the order of only a few molecular layers, smectic films are ideal systems for studying fundamental fluid physics, such as collective molecular ordering, defect and fluctuation phenomena, hydrodynamics, and nonequilibrium behavior in two dimensions (2D), including serving as models of complex biological membranes. Smectic films can be drawn across openings in planar supports resulting in thin, meniscus-bounded membranes, and can also be prepared as bubbles, either supported on an inflation tube or floating freely. The quantized layering renders smectic films uniquely useful in 2D fluid physics. The OASIS team has pursued a variety of ground-based and microgravity applications of thin liquid crystal films to fluid structure and hydrodynamic problems in 2D and quasi-2D systems. Parabolic flights and sounding rocket experiments were carried out in order to explore the shape evolution of free floating smectic bubbles, and to probe Marangoni effects in flat films. The dynamics of emulsions of smectic islands (thicker regions on thin background films) and of microdroplet inclusions in spherical films, as well as thermocapillary effects, were studied over extended periods within the OASIS (Observation and Analysis of Smectic Islands in Space) project on the International Space Station. We summarize the technical details of the OASIS hardware and give preliminary examples of key observations.",
+    "author": [
+      "Clark, Noel A.",
+      "Eremin, Alexey",
+      "Glaser, Matthew A.",
+      "Hall, Nancy",
+      "Harth, Kirsten",
+      "Klopp, Christoph",
+      "Maclennan, Joseph E.",
+      "Park, Cheol S.",
+      "Stannarius, Ralf",
+      "Tin, Padetha",
+      "Thurmes, William N.",
+      "Trittel, Torsten"
+    ],
+    "doi": [
+      "10.1016/j.asr.2017.04.014",
+      "10.48550/arXiv.1706.00866"
+    ],
+    "keyword": [
+      "Liquid crystal",
+      "Smectic",
+      "Microgravity",
+      "2D hydrodynamics",
+      "Condensed Matter - Soft Condensed Matter"
+    ],
+    "pub": "Advances in Space Research",
+    "title": [
+      "Realization of hydrodynamic experiments on quasi-2D liquid crystal films in microgravity"
+    ],
+    "year": "2017",
+    "citation_count": 18,
+    "summary": "Freely suspended films of smectic liquid crystals are unique examples of quasi two-dimensional fluids. Mechanically stable and with quantized thickness of the order of only a few molecular layers. Smectic films are ideal systems for studying fundamental fluid physics."
+  },
+  {
+    "bibcode": "2014LSSR....3...63F",
+    "citation_count": 8,
+    "abstract": "Microalgae have great potential to be used as part of a regenerative life support system and to facilitate in-situ resource utilization (ISRU) on long-duration human space missions. Little is currently known, however, about microalgal responses to the space environment over long (months) or even short (hours to days) time scales. We describe here the development of biological support subsystems for a prototype \"3U\" (i.e., three conjoined 10-cm cubes) nanosatellite, called GraviSat, designed to experimentally elucidate the effects of space microgravity and the radiation environment on microalgae and other microorganisms. The GraviSat project comprises the co-development of biological handling-and-support technologies with implementation of integrated measurement hardware for photosynthetic efficiency and physiological activity in support of long-duration (3-12 months) space missions. It supports sample replication in a fully autonomous system that will grow and analyze microalgal cultures in 120 μL wells around the circumference of a microfluidic polymer disc; the cultures will be launched while in stasis, then grown in orbit. The disc spins at different rotational velocities to generate a range of artificial gravity levels in space, from microgravity to multiples of Earth gravity. Development of the biological support technologies for GraviSat comprised the screening of more than twenty microalgal strains for various physical, metabolic and biochemical attributes that support prolonged growth in a microfluidic disc, as well as the capacity for reversible metabolic stasis. Hardware development included that necessary to facilitate accurate and precise measurements of physical parameters by optical methods (pulse amplitude modulated fluorometry) and electrochemical sensors (ion-sensitive microelectrodes). Nearly all microalgal strains were biocompatible with nanosatellite materials; however, microalgal growth was rapidly inhibited (∼1 week) within sealed microwells that did not include dissolved bicarbonate due to CO<SUB>2</SUB> starvation. Additionally, oxygen production by some microalgae resulted in bubble formation within the wells, which interfered with sensor measurements. Our research achieved prolonged growth periods (&gt;10 months) without excess oxygen production using two microalgal strains, Chlorella vulgaris UTEX 29 and Dunaliella bardawil 30 861, by lowering light intensities (2-10 μmol photons m<SUP>-2</SUP> s<SUP>-1</SUP>) and temperature (4-12 °C). Although the experiments described here were performed to develop the GraviSat platform, the results of this study should be useful for the incorporation of microalgae in other satellite payloads with low-volume microfluidic systems.",
+    "author": [
+      "Fleming, Erich D.",
+      "Bebout, Brad M.",
+      "Tan, Ming X.",
+      "Selch, Florian",
+      "Ricco, Antonio J."
+    ],
+    "doi": [
+      "10.1016/j.lssr.2014.09.004"
+    ],
+    "keyword": [
+      "Nanosatellite",
+      "GraviSat",
+      "Photosynthesis",
+      "Microgravity",
+      "Gravitational controls",
+      "Algae",
+      "Cyanobacteria",
+      "Life support",
+      "In-situ resource utilization",
+      "Pulse-amplitude-modulated fluorometry"
+    ],
+    "pub": "Life Sciences in Space Research",
+    "title": [
+      "Biological system development for GraviSat: A new platform for studying photosynthesis and microalgae in space"
+    ],
+    "year": "2014",
+    "summary": "Microalgae have great potential to be used as part of a regenerative life support system. Little is currently known about microalgal responses to the space environment over long (months) or even short (hours to days) time scales."
+  },
+  {
+    "bibcode": "2022FrST....332610C",
+    "abstract": "2D and 3D Clinostats are used to simulate microgravity on Earth. These machines continuously alter the sample's orientation, so the acceleration vector changes faster than the biological endpoint being monitored. Two commercially available microgravity simulators are the Rotary Cell Culture System (Synthecon Inc.), which is a 2D clinostat, and the RPM 2.0 (Yuri), which is a 3D clinostat that can operate as a random positioning machine or in constant frame velocity mode. We have developed an inexpensive 3D clinostat that can be 3D printed and assembled easily. To determine the optimal combination of inner (I) and outer (O) frame velocities to simulate microgravity, two factors were considered: the time-averaged magnitude and the distribution of the acceleration vector. A computer model was developed to predict the acceleration vector for combinations of frame velocities between 0.125 revolutions per minute (rpm) and 4 rpm, and a combination of I = 1.5 rpm and O = 3.875 rpm was predicted to produce the best microgravity simulation. Two other frame velocity combinations were also used in further tests: I = 0.75 rpm and O = 3.625 rpm, and I = 2 rpm and O = 1.125 rpm. By operating the RPM 2.0 in constant velocity mode at these three velocity combinations, the RPM 2.0 algorithm data confirmed that these operating conditions simulated microgravity. Mycobacterium marinum was selected for biological comparison experiments as this bacterium can grow as a biofilm or a planktonic culture. Biofilm experiments revealed that the RPM 2.0 and the 3D clinostat with I = 1.5 rpm and O = 3.825 rpm produced similar structures in attached biofilm, and similar changes in transcriptome for the bacteria in suspension compared to the normal gravity transcriptome. Operating the 3D clinostat at I = 2 rpm and O = 1.125 rpm, and the Synthecon 2D clinostat in simulated microgravity orientation at 25 rpm resulted in the same decreased planktonic growth and increased rifampicin survival compared to normal gravity. This study validates the inexpensive 3D clinostat and demonstrates the importance of testing the operating conditions of lab-developed clinostats with biological experiments.",
+    "author": [
+      "Clary, Joseph L.",
+      "France, Creighton S.",
+      "Lind, Kara",
+      "Shi, Runhua",
+      "Alexander, J. Steven",
+      "Richards, Jeffrey T.",
+      "Scott, Rona S.",
+      "Wang, Jian",
+      "Lu, Xiao-Hong",
+      "Harrison, Lynn"
+    ],
+    "doi": [
+      "10.3389/frspt.2022.1032610"
+    ],
+    "pub": "Frontiers in Space Technologies",
+    "title": [
+      "Development of an inexpensive 3D clinostat and comparison with other microgravity simulators using Mycobacterium marinum"
+    ],
+    "year": "2022",
+    "citation_count": 6,
+    "summary": "2D and 3D Clinostats are used to simulate microgravity on Earth. We have developed an inexpensive 3D clinostat that can be 3D printed and assembled easily."
+  },
+  {
+    "bibcode": "2020AcAau.177..639P",
+    "abstract": "Percolating reaction-diffusion waves in disordered random media are encountered in many branches of modern science, ranging from physics and biology to material science and combustion. Most disordered reaction-diffusion systems, however, have complex morphologies and reaction kinetics that complicate the study of the dynamics. Flames in suspensions of heterogeneously reacting metal-fuel particles is a rare example of a reaction-diffusion wave with a simple structure formed by point-like heat sources having well-defined ignition temperature thresholds and combustion times. Particle sedimentation and natural convection can be suppressed in the free-fall conditions of sounding rocket experiments, enabling the properties of percolating flames in suspensions to be observed, studied, and compared with emerging theoretical models. The current paper describes the design of the European Space Agency PERWAVES microgravity combustion apparatus, built by the Airbus Defense and Space team from Bremen in collaboration with the scientific research teams from McGill University and the Technical University of Eindhoven, and discusses the results of two sounding-rocket flight experiments. The apparatus allows multiple flame experiments in quartz glass tubes filled with uniform suspensions of 25-micron iron particles in oxygen/xenon gas mixtures. The experiments performed during the MAXUS-9 (April 2017) and TEXUS-56 (November 2019) sounding rocket flights have confirmed flame propagation in the discrete mode, which is a pre-requisite for percolating-flame behavior, and have allowed observation of the flame structure in the vicinity of the propagation threshold.",
+    "author": [
+      "Palečka, Jan",
+      "Goroshin, Samuel",
+      "Higgins, Andrew J.",
+      "Shoshin, Yuriy",
+      "de Goey, Philip",
+      "Angilella, Jean-Régis",
+      "Oltmann, Hergen",
+      "Stein, Andreas",
+      "Schmitz, Burkhard",
+      "Verga, Antonio",
+      "Vincent-Bonnieu, Sébastien",
+      "Sillekens, Wim",
+      "Bergthorson, Jeffrey M."
+    ],
+    "doi": [
+      "10.1016/j.actaastro.2020.07.033"
+    ],
+    "keyword": [
+      "Microgravity science",
+      "Sounding rocket",
+      "Metal combustion",
+      "Percolation",
+      "Reaction-diffusion waves",
+      "Discrete combustion"
+    ],
+    "pub": "Acta Astronautica",
+    "title": [
+      "Percolating Reaction-Diffusion Waves (PERWAVES)-Sounding rocket combustion experiments"
+    ],
+    "year": "2020",
+    "citation_count": 15,
+    "summary": "Flames in suspensions of heterogeneously reacting metal-fuel particles are rare example of a reaction-diffusion wave with a simple structure. Particle sedimentation and natural convection can be suppressed in the free-fall conditions of sounding rocket experiments."
+  },
+  {
+    "bibcode": "2025MicST..37...22F",
+    "abstract": "MiniFix, a syringe-based biological fixation system (SBBFS) is a versatile, fully 3D-printed syringe-driven, stepper motor-operated platform designed for the chemical fixation of biological samples in space-based research. Unlike conventional systems, it leverages additive manufacturing to provide modularity and customizability, enabling manipulation and a chemical fixation of biological samples under altered gravity conditions. MiniFix has performed five successful missions on the MAPHEUS sounding rocket and has demonstrated its reliability and adaptability. The integrated thermal management system uses waste heat from the stepper motors to maintain accurate sample temperature and in turn reduces power consumption and weight. MiniFix is particularly notable for its flexibility, allowing adaptation to diverse biological model systems, from simple organisms to more complex tissue cultures. Its modular design and 3D-printing process enable quick, cost-effective adjustments for different experimental setups. It was successfully printed with three different materials- PLA (Polylactic acid), PETG (Polyethylene terephthalate glycol-modified), and the biodegradable GreenTEC Pro. Its ability to integrate modifications such as illumination further enhances its adaptability for future space missions, for instance with photosynthetic organisms. By offering reliability, modular flexibility, and adaptation to a broad range of biological research goals, the SBBFS represents a new approach to construct flexible hardware for space and gravitational biology.",
+    "author": [
+      "Feles, Sebastian",
+      "Keßler, Raphael",
+      "Hauslage, Jens"
+    ],
+    "doi": [
+      "10.1007/s12217-025-10178-4"
+    ],
+    "keyword": [
+      "Syringe-based fixation system",
+      "Microgravity experimental setup",
+      "Sounding rocket",
+      "Gravitational biology",
+      "3D-printing for space"
+    ],
+    "pub": "Microgravity Science and Technology",
+    "title": [
+      "Pioneering the Future of Experimental Space Hardware: MiniFix - a Fully 3D-Printed and Highly Adaptable System for Biological Fixation in Space"
+    ],
+    "year": "2025",
+    "citation_count": 0,
+    "summary": "MiniFix is a syringe-driven, stepper motor-operated platform. It leverages additive manufacturing to provide modularity and customizability. It has performed five successful missions on the MAPHEUS sounding rocket."
+  },
+  {
+    "bibcode": "2023MicST..36....1L",
+    "abstract": "Unprecedented experimental conditions were provided for research in space biology following the completion of the Chinese Space Station. The next decade is predicted to witness considerable developments in this subject. Space cell culture is a crucial experimental technique in space biology. The Cell Tissue Culture Experiment Module (CTCEM) aboard the space station's Biotechnology Experiment Rack is customized equipment designed for the microgravity environment in space. It provides suitable culture conditions for cell growth, including temperature and CO<SUB>2</SUB> concentration control, automatic liquid exchange, and automated observation via visible light microscopy, fluorescence microscopy, and laser confocal microscopy. The Tianzhou-5 Launch Cell Life Support Module (LCLSM) was developed to meet the requirements for transporting samples for space station cell experiments. This device can provide the required temperature, CO<SUB>2</SUB> concentration, and nutrient solution replacement for cell experiment sample transportation. It also stores cells during ground transportation, launches, and in-orbit flights to ensure that they arrive at a space station with good physiological conditions. This article describes space cell bioreactors, the detailed functions and usage methods of CTCEM and LCLSM, and discusses the entire process of transporting cells to the space station and conducting space cell culture experiments through the TZ5 mission.",
+    "author": [
+      "Liu, Fangwu",
+      "Wu, Shali",
+      "Zheng, Weibo",
+      "Yuan, Yongchun",
+      "Tian, Qing",
+      "Fan, Ping",
+      "Wu, Mengrui",
+      "Zhang, Tao",
+      "Yu, Luyang",
+      "Wang, Jinfu"
+    ],
+    "doi": [
+      "10.1007/s12217-023-10081-w"
+    ],
+    "keyword": [
+      "Chinese space station",
+      "Microgravity science",
+      "Space cell culture",
+      "Automated cell cultivation",
+      "Uplink life support"
+    ],
+    "pub": "Microgravity Science and Technology",
+    "title": [
+      "Research and Development of Cell Culture Devices Aboard the Chinese Space Station"
+    ],
+    "year": "2023",
+    "citation_count": 6,
+    "summary": "The Cell Tissue Culture Experiment Module (CTCEM) aboard the space station's Biotechnology Experiment Rack is customized for the microgravity environment in space. The Tianzhou-5 Launch Cell Life Support Module (LCLSM) was developed to meet the requirements for transporting samples for space station cell experiments."
+  },
+  {
+    "bibcode": "2020AeMiS..99..135A",
+    "abstract": "Sustainable development in space is based on affordable initiatives. Reuse of hardware is a strategy increasingly adopted to reduce the experiment costs, but its success relies on adapting the biological systems to experiment units. MULTI-TROP won the Youth ISS Science (YiSS) call promoted by Agenzia Spaziale Italiana (ASI) in 2017 and was performed on the ISS during the VITA mission. Kayser Italia provided to ASI the industrial support services for the new payload integration process, operations and logistics. The experiment was aimed to study hydrotropism and chemotropism in roots of seeds germinating in microgravity. The experiment unit (EU) was selected within a set of previously flown EUs designed by Kayser Italia. Use of a hardware designed for a different experiment was a challenge and technical constraints got complicated by the interaction with environmental conditions and timing of pre-flight and in-flight operations. Several constraints had to be solved to achieve MULTI-TROP scientific goals. Biological tests allowed an accurate selection of the plant species on the basis of the hardware design and environmental conditions expected during the experiment. In addition, arrangements of the experimental setup were necessary. Overall, the experiment was successfully performed and the scientific goals were fully achieved.",
+    "author": [
+      "Aronne, Giovanna",
+      "Izzo, Luigi Gennaro",
+      "Romano, Leone Ermes",
+      "De Francesco, Sara",
+      "De Micco, Veronica",
+      "De Pascale, Stefania",
+      "Carrubba, Elisa",
+      "Galoforo, Germana",
+      "Piccirillo, Sara",
+      "Valentini, Giovanni",
+      "Mascetti, Gabriele"
+    ],
+    "doi": [
+      "10.1007/s42496-020-00040-8"
+    ],
+    "keyword": [
+      "Microgravity",
+      "Plant biology",
+      "Refurbished hardware",
+      "Root tropisms"
+    ],
+    "pub": "Aerotecnica Missili & Spazio",
+    "title": [
+      "Solutions to Overcome Technical Constraints and Achieve Scientific Goals of the Multi-trop Experiment"
+    ],
+    "year": "2020",
+    "citation_count": 2,
+    "summary": "MULTI-TROP won the Youth ISS Science (YiSS) call promoted by Agenzia Spaziale Italiana (ASI) in 2017. It was performed on the ISS during the VITA mission. The experiment was aimed to study hydrotropism and chemotropism in roots of seeds germinating in microgravity."
+  },
+  {
+    "bibcode": "2005ESASP.590..531F",
+    "citation_count": 1,
+    "abstract": "The MASER 10 was launched on 2 May 2005. This was the 10<SUP>th</SUP> flight of the Swedish Space Corporation (SSC) Microgravity Rocket programme. MASER 10 carried 4 experiment modules. The BIM module contained two biological experiments, investigating the effects of microgravity in mammalian cells. The ITEL-2 module investigated Interfacial Turbulence in an Evaporating Liquid with a free liquid surface. The CDIC created chemo-hydrodynamic pattern formation at a two-dimensional interface of two liquids. The TRUE-2 measured the effect of Thermal Radiation Forces on a solid disc crossed by a heat flux. The experiments were successful to 100% during the flight. After hard payload landing, the final success rate has been estimated to 90%. The Service Systems included high-speed telemetry/telecommand link to transmit measurement data and CCSDS compatible ground transmission of real-time high-quality digital video images from the 7 onboard cameras. The 351 kg payload was launched by the last existing Skylark rocket motor, providing an apogee of 252 km and more than 6 minutes of microgravity.",
+    "author": [
+      "Florin, Gunnar",
+      "Broxvall, Maurits",
+      "Holm, Per",
+      "Lundin, Mikael",
+      "Löth, Kenneth",
+      "Törnqvist, Marcus"
+    ],
+    "keyword": [
+      "Microgravity"
+    ],
+    "pub": "17th ESA Symposium on European Rocket and Balloon Programmes and Related Research",
+    "title": [
+      "The MASER-10 microgravity rocket flight"
+    ],
+    "year": "2005",
+    "summary": "The MASER 10 was launched on 2 May 2005. It was the 10th flight of the Swedish Space Corporation's Microgravity Rocket programme. The 351 kg payload was launched by the last existing Skylark rocket."
+  },
+  {
+    "bibcode": "2024ChRv..124.3085K",
+    "abstract": "Based on the experiments carried out over the past decade at microgravity conditions, an overview of our current knowledge of bubbly and slug flows is presented. The transition from bubble to slug flow, the void fraction and the pressure drop are discussed from the data collected in the literature. The transition from bubble to slug flow may be predicted by introducing a critical void fraction that depends on the fluid properties and the pipe diameter; however, the role of coalescence which controls this transition is not clearly understood. The void fraction may be accurately calculated using a drift-flux model. It is shown from local measurements that the drift of the gas with respect to the mixture is due to non-uniform radial distribution of void fraction. The pressure drop happens to be controlled by the liquid flow for bubbly flow whereas for slug flow the experimental results show that pressure drops is larger than expected. From this study, the guidelines for future research in microgravity are given.",
+    "author": [
+      "Krasley, Andrew T.",
+      "Li, Eugene",
+      "Galeana, Jesus M.",
+      "Bulumulla, Chandima",
+      "Beyene, Abraham G.",
+      "Demirer, Gozde S."
+    ],
+    "doi": [
+      "10.1021/acs.chemrev.3c00581"
+    ],
+    "keyword": [
+      "general chemistry"
+    ],
+    "pub": "Chemical Reviews",
+    "title": [
+      "Carbon Nanomaterial Fluorescent Probes and Their Biological Applications"
+    ],
+    "year": "2024",
+    "citation_count": 27,
+    "summary": "Based on the experiments carried out over the past decade at microgravity conditions, an overview of our current knowledge of bubbly and slug flows is presented. The transition from bubble to slug flow, the void fraction and the pressure drop are discussed. The guidelines for future research in microgravity are given."
+  },
+  {
+    "bibcode": "1994JSpRo..31..937T",
+    "citation_count": 15,
+    "abstract": "A mathematical model was recently developed to characterize cell-medium interactions within a Couette-flow bioreactor. To test the efficiency of the model, numerical simulations and space-flight experiments have been conducted. In this study, the momentum equations for the steady-state fluid flow is solved first followed by the equations for the motion of a particle. Results showed that in unit gravity, the bioreactor would simulate primary microgravity trajectories of particles and migration time. However, by rotating the bioreactor under the influence of gravity produces a significant component of particle motion and associated shear stress not found in microgravity environment. In addition, the total force per unit of cross-sectional area on a particle in microgravity is significantly smaller than the calculated value in unit gravity.",
+    "author": [
+      "Tsao, Yow-Min D.",
+      "Boyd, Ernest",
+      "Wolf, David A.",
+      "Spaulding, Glenn"
+    ],
+    "doi": [
+      "10.2514/3.26541"
+    ],
+    "keyword": [
+      "Aerospace Environments",
+      "Bioreactors",
+      "Cells (Biology)",
+      "Couette Flow",
+      "Earth Environment",
+      "Equations Of Motion",
+      "Hydrodynamics",
+      "Computerized Simulation",
+      "Gravitational Effects",
+      "Mathematical Models",
+      "Microgravity",
+      "Navier-Stokes Equation",
+      "Particle Motion",
+      "Particle Trajectories",
+      "Shear Stress",
+      "Steady State",
+      "Fluid Mechanics and Heat Transfer"
+    ],
+    "pub": "Journal of Spacecraft and Rockets",
+    "title": [
+      "Fluid dynamics within a rotating bioreactor in space and earth environments"
+    ],
+    "year": "1994",
+    "summary": "A mathematical model was recently developed to characterize cell-medium interactions within a Couette-flow bioreactor. To test the efficiency of the model, numerical simulations and space-flight experiments have been conducted. Results showed that in unit gravity, theBioreactor would simulate primary microgravity trajectories of particles and migration time."
+  },
+  {
+    "bibcode": "2010cosp...38.3117T",
+    "citation_count": 0,
+    "abstract": "The space environment contains two major biologically significant influences: space radiations and microgravity. A p53 tumor suppressor protein plays a role as a guardian of the genome through the activity of p53-centered signal transduction pathways. The aim of this study was to clarify the biological effects of space radiations, microgravity and a space environment on the gene and protein expression of p53-dependent regulated genes. Space experiments were performed with two human cultured lymphoblastoid cell lines: one cells line (TSCE5) bears a wild-type p53 gene status, and another cells line (WTK1) bears a mutated p53 gene status. Un-der one gravity or microgravity condition, the cells were grown in the cell biology experimental facility (CBEF) of the International Space Station (ISS) for 8 days without experiencing the stress during launching and landing because the cells were frozen during these periods. Ground control samples also were cultured for 8 days in the CBEF on the ground during the same periods as space flight. Gene and protein expression was analyzed by using DNA chip (a 44k whole human genome microarray, Agilent Technologies Inc.) and protein chip (PanoramaTM Ab MicroArray, Sigma-Aldrich Co.), respectively. In addition, we analyzed the gene expression in cultured cells after space flight during 133 days with frozen condition. We report the results and discussion from the viewpoint of the functions of the up-regulated and down-regulated genes after an exposure to space radiations and/or microgravity. The initial goal of this space experiment was completely achieved. It is expected that data from this type of work will be helpful in designing physical protection from the deleterious effects of space radiations during long term stays in space.",
+    "author": [
+      "Takahashi, Akihisa",
+      "Ohnishi, Takeo",
+      "Suzuki, Hiromi",
+      "Omori, Katsunori",
+      "Seki, Masaya",
+      "Hashizume, Toko",
+      "Shimazu, Toru",
+      "Ishioka, Noriaki"
+    ],
+    "pub": "38th COSPAR Scientific Assembly",
+    "title": [
+      "Space experiment \"Rad Gene\"-report 1; p53-Dependent gene expression in human cultured cells exposed to space environment"
+    ],
+    "year": "2010",
+    "summary": "A p53 tumor suppressor protein plays a role as a guardian of the genome. The aim of this study was to clarify the biological effects of space radiations, microgravity and a space environment on the gene and protein expression of p53-dependent regulated genes."
+  },
+  {
+    "bibcode": "2007MicST..19...75W",
+    "citation_count": 3,
+    "abstract": "CCM produces hardware for biological microgravity experiments since 1982. For three Soyuz missions, CCM provided the experiment hardware in different configurations: TMA-1 \"ODISSEA\": Battery powered, autonomous system with experiment units for three biological experiments, each in their own experiment container. TMA-4 \"DELTA\": Experiment units and control electronics for four biological experiments in KUBIK. Different hardware configurations and control systems, adapted to the specific requirements for each experiment. TMA-8 mission: Reflight of the TUBUL experiment of the DELTA mission The CCM plungerbox unit is a modular experiment equipment, that can be adapted to the specific requirements of the scientists. Also the mission requirements, such as size and weight limitations, available power and the number of levels of containment are different for each flight. It is the challenge for CCM to provide the optimal hardware configuration, for each space mission, aiming at a maximum scientific result.",
+    "author": [
+      "Willemsen, H. P.",
+      "Langerak, E."
+    ],
+    "doi": [
+      "10.1007/BF02919457"
+    ],
+    "pub": "Microgravity Science and Technology",
+    "title": [
+      "Hardware for biological microgravity experiments in Soyuz missions"
+    ],
+    "year": "2007",
+    "summary": "CCM produces hardware for biological microgravity experiments since 1982. For three Soyuz missions, CCM provided the experiment hardware in different configurations. It is the challenge for CCM to provide the optimal hardware configuration, for each space mission."
+  },
+  {
+    "bibcode": "1990spte.conf.....K",
+    "citation_count": 2,
+    "abstract": "Various papers on space technology and science are presented. The general topics addressed include: national space programs; propulsion; materials and structure, flight dynamics and astrodynamics; fluid dynamics; thermal environment and thermochemistry; electronic components and devices; computer and data systems; guidance, navigation, and control; robotics; systems engineering. Also discussed are: space transportation systems; spacecraft systems; space station and manned flight; balloons; satellite communications and broadcasting; lunar and planetary exploration; space science; earth observations; space medicine; space biology; microgravity; space industrialization; space law and international cooperation.",
+    "author": [
+      "Kuriki, Kyoichi"
+    ],
+    "keyword": [
+      "Aerospace Sciences",
+      "Conferences",
+      "Space Exploration",
+      "Space Technology Experiments",
+      "Apogee Boost Motors",
+      "Combustion Chambers",
+      "Film Cooling",
+      "Fuel Injection",
+      "Heat Transfer",
+      "Hydrazine Engines",
+      "Hydrocarbon Fuels",
+      "Hydrogen Oxygen Engines",
+      "Launch Vehicles",
+      "Liquid Propellant Rocket Engines",
+      "Nuclear Fusion",
+      "Propulsion System Performance",
+      "Solid Propellant Rocket Engines",
+      "Thrust Chambers",
+      "Turbine Pumps",
+      "Astronautics (General)"
+    ],
+    "pub": "Space Technology and Science",
+    "title": [
+      "International Symposium on Space Technology and Science, 17th, Tokyo, Japan, May 20-25, 1990, Proceedings. Vols. 1 &amp; 2"
+    ],
+    "year": "1990",
+    "summary": "General topics addressed include: national space programs; propulsion; materials and structure. Also discussed are: space transportation systems; spacecraft systems; space station and manned flight."
+  },
+  {
+    "bibcode": "1991JCrGr.110..312S",
+    "citation_count": 10,
+    "abstract": "We have designed apparatus and an experimental protocol for crystallization of biological macromolecules aboard the MIR spacestation. Techniques to be employed include vapor diffusion, boundary layer diffusion, and batch crystallization methods over periods of time from six weeks to 3 months. Photography of the specimens before and after return to earth will complement characterization of ground- and space-grown specimens by X-ray crystallography.",
+    "author": [
+      "Stoddard, Barry L.",
+      "Strong, Roland K.",
+      "Farber, Gregory K.",
+      "Arrott, Anthony",
+      "Petsko, Gregory A."
+    ],
+    "doi": [
+      "10.1016/0022-0248(91)90900-P"
+    ],
+    "pub": "Journal of Crystal Growth",
+    "title": [
+      "Design of apparatus and experiments to determine the effect of microgravity on the crystallization of biological macromolecules using the MIR spacestation"
+    ],
+    "year": "1991",
+    "summary": "We have designed apparatus and an experimental protocol for crystallization of biological macromolecules aboard the MIR spacestation. Techniques to be employed include vapor diffusion, boundary layer diffusion, and batch crystallization methods. Photography of the specimens before and after return to earth will complement characterization of ground- and space-grown specimens."
+  },
+  {
+    "bibcode": "2021Life...12...47A",
+    "abstract": "This work is a review of the experiments carried out in the Russian segment of the ISS (inside and outside) from 2005 to 2016 on the effect of the space flight factor on the resting stages of organisms. In outer space, ultraviolet, a wide range of high and low temperatures, cosmic radiation, altered gravity, modified electromagnetic field, vacuum, factors of technical origin, ultrasound, microwave radiation, etc. and their combination determine the damaging effect on living organisms. At the same time, biological dormancy, known in a wide range of bacteria, fungi, animals and plants, allows them to maintain the viability of their dormant stages in extreme conditions for a long time, which possibly allows them to survive during space flight. From 2005 to 2016, the resting stages (propagules) of micro- and multicellular organisms were tested on the ISS to assess their ability to survive after prolonged exposure to the conditions of open space and space flight. Among the more than 40 species studied, about a third were dormant stages of aquatic organisms (eggs of cyprinodont fish, daphnia embryos, resting eggs of fairy shrimps, tadpole shrimps, copepods and ostracods, diapausing larvae of dipterans, as well as resting cysts of algae). The experiments were carried out within the framework of four research programs: (1) inside the ISS with a limited set of investigated species (Akvarium program); (2) outside the station in outer space without exposure to ultraviolet radiation (Biorisk program); (3) under modified space conditions simulating the surface of Mars (Expose program); and (4) in an Earth-based laboratory where single-factor experiments were carried out with neutron radiation, modified magnetic field, microwave radiation and ultrasound. Fundamentally new data were obtained on the stability of the resting stages of aquatic organisms exposed to the factors of the space environment, which modified the idea of the possibility of bringing Earth life forms to other planets with spacecraft and astronauts. It also can be used for creating an extraterrestrial artificial ecosystem and searching for extraterrestrial life.",
+    "author": [
+      "Alekseev, Victor R.",
+      "Hwang, Jiang-Shiou",
+      "Levinskikh, Margarita A."
+    ],
+    "doi": [
+      "10.3390/life12010047"
+    ],
+    "keyword": [
+      "crustacean dormant stages",
+      "open space conditions",
+      "diapause",
+      "space flight factors",
+      "ISS",
+      "interplanetary quarantine",
+      "astrobiology",
+      "hydrobiology",
+      "microgravity",
+      "cosmic radiation",
+      "ultraviolet light",
+      "magnetic field",
+      "temperature effects",
+      "search for extraterrestrial life forms"
+    ],
+    "pub": "Life",
+    "title": [
+      "Effect of Space Flight Factor on Dormant Stages in Aquatic Organisms: A Review of International Space Station and Terrestrial Experiments"
+    ],
+    "year": "2021",
+    "citation_count": 3,
+    "summary": "This work is a review of the experiments carried out in the Russian segment of the ISS (inside and outside) from 2005 to 2016. In outer space, ultraviolet, a wide range of high and low temperatures, cosmic radiation, altered gravity, modified electromagnetic field, vacuum, factors of technical origin, ultrasound, microwave radiation, etc. and their combination determine the damaging effect on living organisms."
+  }
+]
